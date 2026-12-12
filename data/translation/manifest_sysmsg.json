@@ -1,0 +1,17 @@
+{
+ "scope": "sysmsg",
+ "unique": 208,
+ "chars": 4591,
+ "skipped": {
+  "empty": 0,
+  "kata": 0,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\sysmsg_000.jsonl",
+   "rows": 208,
+   "chars": 4591
+  }
+ ]
+}

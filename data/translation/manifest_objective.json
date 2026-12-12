@@ -1,0 +1,17 @@
+{
+ "scope": "objective",
+ "unique": 287,
+ "chars": 5827,
+ "skipped": {
+  "empty": 0,
+  "kata": 0,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\objective_000.jsonl",
+   "rows": 287,
+   "chars": 5827
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scope": "battle",
+ "unique": 1663,
+ "chars": 70229,
+ "skipped": {
+  "empty": 0,
+  "kata": 23,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\battle_000.jsonl",
+   "rows": 142,
+   "chars": 6032
+  },
+  {
+   "file": "batches\\battle_001.jsonl",
+   "rows": 138,
+   "chars": 6003
+  },
+  {
+   "file": "batches\\battle_002.jsonl",
+   "rows": 135,
+   "chars": 6002
+  },
+  {
+   "file": "batches\\battle_003.jsonl",
+   "rows": 128,
+   "chars": 6025
+  },
+  {
+   "file": "batches\\battle_004.jsonl",
+   "rows": 123,
+   "chars": 6005
+  },
+  {
+   "file": "batches\\battle_005.jsonl",
+   "rows": 126,
+   "chars": 6026
+  },
+  {
+   "file": "batches\\battle_006.jsonl",
+   "rows": 142,
+   "chars": 6041
+  },
+  {
+   "file": "batches\\battle_007.jsonl",
+   "rows": 137,
+   "chars": 6040
+  },
+  {
+   "file": "batches\\battle_008.jsonl",
+   "rows": 137,
+   "chars": 6006
+  },
+  {
+   "file": "batches\\battle_009.jsonl",
+   "rows": 138,
+   "chars": 6016
+  },
+  {
+   "file": "batches\\battle_010.jsonl",
+   "rows": 217,
+   "chars": 6015
+  },
+  {
+   "file": "batches\\battle_011.jsonl",
+   "rows": 100,
+   "chars": 4018
+  }
+ ]
+}

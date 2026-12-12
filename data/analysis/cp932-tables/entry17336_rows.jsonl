@@ -1,0 +1,308 @@
+{"path": "0/0", "row": 0, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5282c68ba482c99286899b82a982e790698c5282b581411b4334faf690858ad61b5282f096da8e7782b98149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bRと共に中央から進軍し、\u001bC4汜水関\u001bRを目指せ！", "clean": "[C1]%s[R]と共に中央から進軍し、[C4]汜水関[R]を目指せ！"}
+{"path": "0/0", "row": 1, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b528c52926381411b4334faf690858ad61b52914f82c9939e92428149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR軍団、\u001bC4汜水関\u001bR前に到達！", "clean": "[C1]%s[R]軍団、[C4]汜水関[R]前に到達！"}
+{"path": "0/0", "row": 2, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4331e5cd8f701b52814195bae28b90fc82aa8a6d95db82c582ab82c882a296cd976c8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁術\u001bR、兵站線が確保できない模様！", "clean": "[C1]袁術[R]、兵站線が確保できない模様！"}
+{"path": "0/0", "row": 3, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433125731b528c529263814195ba97c682aa93cd82a982b88bea90ed8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR軍団、兵糧が届かず苦戦！", "clean": "[C1]%s[R]軍団、兵糧が届かず苦戦！"}
+{"path": "0/0", "row": 4, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334faf690858ad61b52914f82cc934782f09f7296c582b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4汜水関\u001bR前の敵を殲滅せよ！", "clean": "[C4]汜水関[R]前の敵を殲滅せよ！"}
+{"path": "0/0", "row": 5, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4331e5cd8f701b5282f089878cec82b5814195bae28b90fc82f08a6d95db82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁術\u001bRを援護し、兵站線を確保せよ！", "clean": "[C1]袁術[R]を援護し、兵站線を確保せよ！"}
+{"path": "0/0", "row": 6, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b4331e5cd8f701b5281411b4334faf690858ad61b52914f82d695ba97c682cc9741919782f08a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁術\u001bR、\u001bC4汜水関\u001bR前へ兵糧の輸送を開始！", "clean": "[C1]袁術[R]、[C4]汜水関[R]前へ兵糧の輸送を開始！"}
+{"path": "0/0", "row": 7, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433125731b528c529263814195ba97c682f08a6d95db8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR軍団、兵糧を確保！", "clean": "[C1]%s[R]軍団、兵糧を確保！"}
+{"path": "0/0", "row": 8, "nums": [["a", 1], ["b", 3], ["c", 3]], "raw": "1b433125731b528c52926381411b4334faf690858ad61b52914f82e682e8935091de8a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR軍団、\u001bC4汜水関\u001bR前より撤退開始！", "clean": "[C1]%s[R]軍団、[C4]汜水関[R]前より撤退開始！"}
+{"path": "0/0", "row": 9, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4334faf690858ad61b52914f82c91b433289d897591b528f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4汜水関\u001bR前に\u001bC2華雄\u001bR出現！", "clean": "[C4]汜水関[R]前に[C2]華雄[R]出現！"}
+{"path": "0/0", "row": 10, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b52814188ea90c48ecb8c828a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、一斉射撃開始！", "clean": "[C2]董卓軍[R]、一斉射撃開始！"}
+{"path": "0/0", "row": 11, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433198418d878c521b52814190698c5292e28e7e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1連合軍\u001bR、進軍停止！", "clean": "[C1]連合軍[R]、進軍停止！"}
+{"path": "0/0", "row": 12, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4332939f91ec8c521b528b92935f82f090a788b382b581418d558c8282f08e7e82df82e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR拠点を制圧し、攻撃を止めよ！", "clean": "[C2]董卓軍[R]拠点を制圧し、攻撃を止めよ！"}
+{"path": "0/0", "row": 13, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b4332939f91ec8c521b5282cc88ea90c48ecb8c82814192e28e7e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bRの一斉射撃、停止！", "clean": "[C2]董卓軍[R]の一斉射撃、停止！"}
+{"path": "0/0", "row": 14, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433198418d878c521b52814190698c528dc48a4a8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1連合軍\u001bR、進軍再開！", "clean": "[C1]連合軍[R]、進軍再開！"}
+{"path": "0/0", "row": 15, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b8b92935f1b52915396e5814195c296e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央拠点\u001bR全門、閉門！", "clean": "[C4]中央拠点[R]全門、閉門！"}
+{"path": "0/0", "row": 16, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281418f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、出現！", "clean": "[C2]%s[R]、出現！"}
+{"path": "0/0", "row": 17, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b8b92935f1b52915396e581418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央拠点\u001bR全門、開門！", "clean": "[C4]中央拠点[R]全門、開門！"}
+{"path": "0/0", "row": 18, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b528c52926381411b43348cd598538ad61b5282d68cfc82af90698c528a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR軍団、\u001bC4虎牢関\u001bRへ向け進軍開始！", "clean": "[C1]%s[R]軍団、[C4]虎牢関[R]へ向け進軍開始！"}
+{"path": "0/0", "row": 19, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43348cd598538ad61b52914f82f090a788b382b581418fd58ed482f0938a93fc82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bR前を制圧し、衝車を投入せよ！", "clean": "[C4]虎牢関[R]前を制圧し、衝車を投入せよ！"}
+{"path": "0/0", "row": 20, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "8b7d82ac1b43348cd598538ad61b52914f82f090a788b382b581418fd58ed482f0938a93fc82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "急ぎ\u001bC4虎牢関\u001bR前を制圧し、衝車を投入せよ！", "clean": "急ぎ[C4]虎牢関[R]前を制圧し、衝車を投入せよ！"}
+{"path": "0/0", "row": 21, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b5281419c57964382f08b4e93ae8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、弩砲を起動！", "clean": "[C2]董卓軍[R]、弩砲を起動！"}
+{"path": "0/0", "row": 22, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "9c579643814192e28e7e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "弩砲、停止！", "clean": "弩砲、停止！"}
+{"path": "0/0", "row": 23, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "934782cc1b43359c5796431b5282f092448ee682b58141938a90ce8b4082f0946a89f382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "敵の\u001bC5弩砲\u001bRを奪取し、投石機を破壊せよ！", "clean": "敵の[C5]弩砲[R]を奪取し、投石機を破壊せよ！"}
+{"path": "0/0", "row": 24, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "934782cc1b43359c5796431b52814192448ee68149", "utf8_ok": false, "cp932_ok": true, "cp932": "敵の\u001bC5弩砲\u001bR、奪取！", "clean": "敵の[C5]弩砲[R]、奪取！"}
+{"path": "0/0", "row": 25, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "938a90ce8b408141946a89f38149", "utf8_ok": false, "cp932_ok": true, "cp932": "投石機、破壊！", "clean": "投石機、破壊！"}
+{"path": "0/0", "row": 26, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "938a90ce8b4082c982e682e881411b433198418d878c521b5282cc94ed8a51907291e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "投石機により、\u001bC1連合軍\u001bRの被害甚大！", "clean": "投石機により、[C1]連合軍[R]の被害甚大！"}
+{"path": "0/0", "row": 27, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "8fd58ed48141946a89f38149", "utf8_ok": false, "cp932_ok": true, "cp932": "衝車、破壊！", "clean": "衝車、破壊！"}
+{"path": "0/0", "row": 28, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b43348cd598538ad61b5281418fd58ed482c982e682e8946a89f38149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bR、衝車により破壊！", "clean": "[C4]虎牢関[R]、衝車により破壊！"}
+{"path": "0/0", "row": 29, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433225731b5282c682cc90ed82a282f094f082af81411b4334978c977a1b5282d68cfc82a982a68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bRとの戦いを避け、\u001bC4洛陽\u001bRへ向かえ！", "clean": "[C2]%s[R]との戦いを避け、[C4]洛陽[R]へ向かえ！"}
+{"path": "0/0", "row": 30, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b5281411b4334978c977a8e738a58926e1b5282c98cfc82af82c495fa89ce8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、\u001bC4洛陽市街地\u001bRに向けて放火！", "clean": "[C2]董卓軍[R]、[C4]洛陽市街地[R]に向けて放火！"}
+{"path": "0/0", "row": 31, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433125731b5281418bea90ed814981408b7d82ac8b7e898782b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、苦戦！　急ぎ救援せよ！", "clean": "[C1]%s[R]、苦戦！　急ぎ救援せよ！"}
+{"path": "0/0", "row": 32, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433125731b529473919682cc8aeb8b40814981408e8a8b7d8b7e898782b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR敗走の危機！　至急救援せよ！", "clean": "[C1]%s[R]敗走の危機！　至急救援せよ！"}
+{"path": "0/0", "row": 33, "nums": [["a", 1], ["b", 3], ["c", 3]], "raw": "82b782d782c482cc1b43318376838c83438384815b1b529473919682c982e682e881419473966b8149", "utf8_ok": false, "cp932_ok": true, "cp932": "すべての\u001bC1プレイヤー\u001bR敗走により、敗北！", "clean": "すべての[C1]プレイヤー[R]敗走により、敗北！"}
+{"path": "0/0", "row": 34, "nums": [["a", 1], ["b", 3], ["c", 3]], "raw": "1b4331e5cd8fd01b529473919682c982e682e881419473966b8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁紹\u001bR敗走により、敗北！", "clean": "[C1]袁紹[R]敗走により、敗北！"}
+{"path": "0/0", "row": 35, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4331e5cd8fd01b52814190698c528a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁紹\u001bR、進軍開始！", "clean": "[C1]袁紹[R]、進軍開始！"}
+{"path": "0/0", "row": 36, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "975c94f5", "utf8_ok": false, "cp932_ok": true, "cp932": "予備", "clean": "予備"}
+{"path": "0/0", "row": 37, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334faf690858ad61b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4汜水関\u001bR、開門！", "clean": "[C4]汜水関[R]、開門！"}
+{"path": "0/0", "row": 38, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334978c977a8e738a58926e96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4洛陽市街地門\u001bR、開門！", "clean": "[C4]洛陽市街地門[R]、開門！"}
+{"path": "0/0", "row": 39, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "8fd58ed482f01b43348cd598538ad61b5282dc82c58cec897182b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "衝車を\u001bC4虎牢関\u001bRまで護衛せよ！", "clean": "衝車を[C4]虎牢関[R]まで護衛せよ！"}
+{"path": "0/0", "row": 40, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "8fd58ed481418dc493788f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "衝車、再度出現！", "clean": "衝車、再度出現！"}
+{"path": "0/0", "row": 41, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334978c977a8e738a58926e1b5282f094b282af81411b4334939f91ec8c52967b90771b5282f096da8e7782b98149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4洛陽市街地\u001bRを抜け、\u001bC4董卓軍本陣\u001bRを目指せ！", "clean": "[C4]洛陽市街地[R]を抜け、[C4]董卓軍本陣[R]を目指せ！"}
+{"path": "0/0", "row": 42, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433125731b5281411b433289d897591b5282f08c82946a8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、\u001bC2華雄\u001bRを撃破！", "clean": "[C1]%s[R]、[C2]華雄[R]を撃破！"}
+{"path": "0/0", "row": 43, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334faf690858ad61b5282f094b282af81411b43348cd598538ad61b5282d68cfc82a982a68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4汜水関\u001bRを抜け、\u001bC4虎牢関\u001bRへ向かえ！", "clean": "[C4]汜水関[R]を抜け、[C4]虎牢関[R]へ向かえ！"}
+{"path": "0/0", "row": 44, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433289d897591b5282f08c82946a82b581411b4334faf690858ad61b5282f093cb946a82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2華雄\u001bRを撃破し、\u001bC4汜水関\u001bRを突破せよ！", "clean": "[C2]華雄[R]を撃破し、[C4]汜水関[R]を突破せよ！"}
+{"path": "0/0", "row": 45, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433125731b5281411b433289d897591b5282f08c82946a8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、\u001bC2華雄\u001bRを撃破！", "clean": "[C1]%s[R]、[C2]華雄[R]を撃破！"}
+{"path": "0/0", "row": 46, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433125731b5281411b433289d897591b5282f08c82946a8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、\u001bC2華雄\u001bRを撃破！", "clean": "[C1]%s[R]、[C2]華雄[R]を撃破！"}
+{"path": "0/0", "row": 47, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433225731b5282f08c82946a82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bRを撃破せよ！", "clean": "[C2]%s[R]を撃破せよ！"}
+{"path": "0/0", "row": 48, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "8fd58ed481418dc48f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "衝車、再出現！", "clean": "衝車、再出現！"}
+{"path": "0/0", "row": 49, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43348cd598538ad61b5282f094b282af81411b4334978c977a1b5282d68cfc82a982a68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bRを抜け、\u001bC4洛陽\u001bRへ向かえ！", "clean": "[C4]虎牢関[R]を抜け、[C4]洛陽[R]へ向かえ！"}
+{"path": "0/0", "row": 50, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281411b433225731b5282cc8aeb8b4082c98c838d568149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC2%s\u001bRの危機に激昂！", "clean": "[C2]%s[R]、[C2]%s[R]の危機に激昂！"}
+{"path": "0/0", "row": 51, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433225731b5281411b433225731b5282d68cfc82af90698c528a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC2%s\u001bRへ向け進軍開始！", "clean": "[C2]%s[R]、[C2]%s[R]へ向け進軍開始！"}
+{"path": "0/0", "row": 52, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334978c977a8e738a58926e1b5282f094b282af81411b433225731b5282f08c82946a82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4洛陽市街地\u001bRを抜け、\u001bC2%s\u001bRを撃破せよ！", "clean": "[C4]洛陽市街地[R]を抜け、[C2]%s[R]を撃破せよ！"}
+{"path": "0/0", "row": 53, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5282c68ba482c990bc91a482a982e790698c5282b581411b4334faf690858ad61b5282f096da8e7782b98149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bRと共に西側から進軍し、\u001bC4汜水関\u001bRを目指せ！", "clean": "[C1]%s[R]と共に西側から進軍し、[C4]汜水関[R]を目指せ！"}
+{"path": "0/0", "row": 54, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "938c91a482a982e790698c5282b581411b4334faf690858ad61b5282f096da8e7782b98149", "utf8_ok": false, "cp932_ok": true, "cp932": "東側から進軍し、\u001bC4汜水関\u001bRを目指せ！", "clean": "東側から進軍し、[C4]汜水関[R]を目指せ！"}
+{"path": "0/0", "row": 55, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b528aef8f50959491e081418f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR奇襲部隊、出現！", "clean": "[C2]董卓軍[R]奇襲部隊、出現！"}
+{"path": "0/0", "row": 56, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433490bc966889718b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4西防衛拠点南門\u001bR、開門！", "clean": "[C4]西防衛拠点南門[R]、開門！"}
+{"path": "0/0", "row": 57, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b966889718b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央防衛拠点南門\u001bR、開門！", "clean": "[C4]中央防衛拠点南門[R]、開門！"}
+{"path": "0/0", "row": 58, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334938c966889718b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4東防衛拠点南門\u001bR、開門！", "clean": "[C4]東防衛拠点南門[R]、開門！"}
+{"path": "0/0", "row": 59, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433490bc90698c528b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4西進軍拠点南門\u001bR、開門！", "clean": "[C4]西進軍拠点南門[R]、開門！"}
+{"path": "0/0", "row": 60, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b90698c528b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央進軍拠点南門\u001bR、開門！", "clean": "[C4]中央進軍拠点南門[R]、開門！"}
+{"path": "0/0", "row": 61, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b528141914f90fc82cc96e582f088ea90c482c98a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、前線の門を一斉に開門！", "clean": "[C2]董卓軍[R]、前線の門を一斉に開門！"}
+{"path": "0/0", "row": 62, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b5281411b433498418d878c52967b90771b5282d68cfc82af90698c528a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、\u001bC4連合軍本陣\u001bRへ向け進軍開始！", "clean": "[C2]董卓軍[R]、[C4]連合軍本陣[R]へ向け進軍開始！"}
+{"path": "0/0", "row": 63, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433125731b528141947391968149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、敗走！", "clean": "[C1]%s[R]、敗走！"}
+{"path": "0/0", "row": 64, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5282cc8efc88cd82cc934782f088ea917c82b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bRの周囲の敵を一掃せよ！", "clean": "[C1]%s[R]の周囲の敵を一掃せよ！"}
+{"path": "0/0", "row": 65, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433125731b5281418bea90ed8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、苦戦！", "clean": "[C1]%s[R]、苦戦！"}
+{"path": "0/0", "row": 66, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b93ec90bc8b92935f938c96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央南西拠点東門\u001bR、開門！", "clean": "[C4]中央南西拠点東門[R]、開門！"}
+{"path": "0/0", "row": 67, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b93ec90bc8b92935f90bc96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央南西拠点西門\u001bR、開門！", "clean": "[C4]中央南西拠点西門[R]、開門！"}
+{"path": "0/0", "row": 68, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b966b90bc8b92935f938c96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央北西拠点東門\u001bR、開門！", "clean": "[C4]中央北西拠点東門[R]、開門！"}
+{"path": "0/0", "row": 69, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b966b90bc8b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央北西拠点南門\u001bR、開門！", "clean": "[C4]中央北西拠点南門[R]、開門！"}
+{"path": "0/0", "row": 70, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b93ec938c8b92935f966b96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央南東拠点北門\u001bR、開門！", "clean": "[C4]中央南東拠点北門[R]、開門！"}
+{"path": "0/0", "row": 71, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b93ec938c8b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央南東拠点南門\u001bR、開門！", "clean": "[C4]中央南東拠点南門[R]、開門！"}
+{"path": "0/0", "row": 72, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4334939f91ec8c52967b907796e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4董卓軍本陣門\u001bR、開門！", "clean": "[C4]董卓軍本陣門[R]、開門！"}
+{"path": "0/0", "row": 73, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "9286899b82a982e790698c5282b581411b4334faf690858ad61b5282f096da8e7782b98149", "utf8_ok": false, "cp932_ok": true, "cp932": "中央から進軍し、\u001bC4汜水関\u001bRを目指せ！", "clean": "中央から進軍し、[C4]汜水関[R]を目指せ！"}
+{"path": "0/0", "row": 74, "nums": [["a", 1], ["b", 3], ["c", 3]], "raw": "8e9e8ad490d882ea82c982e682e881419473966b8149", "utf8_ok": false, "cp932_ok": true, "cp932": "時間切れにより、敗北！", "clean": "時間切れにより、敗北！"}
+{"path": "0/0", "row": 75, "nums": [["a", 1], ["b", 4], ["c", 1]], "raw": "1b433225731b528c82946a82c982e682e881418f9f97988149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR撃破により、勝利！", "clean": "[C2]%s[R]撃破により、勝利！"}
+{"path": "0/0", "row": 76, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433225731b52814190698c528a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、進軍開始！", "clean": "[C2]%s[R]、進軍開始！"}
+{"path": "0/0", "row": 77, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b5281418e6d8b438fe38fb88149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR、士気上昇！", "clean": "[C2]董卓軍[R]、士気上昇！"}
+{"path": "0/0", "row": 78, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433198418d878c521b5281418e6d8b438fe38fb88149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1連合軍\u001bR、士気上昇！", "clean": "[C1]連合軍[R]、士気上昇！"}
+{"path": "0/0", "row": 79, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433493478b92935f1b5282f090a788b38149814089878c5282cc939e9285916a8e7e82c990ac8cf78149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4敵拠点\u001bRを制圧！　援軍の到着阻止に成功！", "clean": "[C4]敵拠点[R]を制圧！　援軍の到着阻止に成功！"}
+{"path": "0/0", "row": 80, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b4332e6c9f0431b528141919d898782f0977690bf82b582bd96cd976c8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2賈\u001bR、増援を要請した模様！", "clean": "[C2]賈[R]、増援を要請した模様！"}
+{"path": "0/0", "row": 81, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "91ac82e282a982c91b433493478b92935f1b5282f090a788b382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "速やかに\u001bC4敵拠点\u001bRを制圧せよ！", "clean": "速やかに[C4]敵拠点[R]を制圧せよ！"}
+{"path": "0/0", "row": 82, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4332939f91ec8c521b52919d8987959491e08141939e97888149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2董卓軍\u001bR増援部隊、到来！", "clean": "[C2]董卓軍[R]増援部隊、到来！"}
+{"path": "0/0", "row": 83, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b4331e5cd8fd01b5282cc9473966b82c9928d88d382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1袁紹\u001bRの敗北に注意せよ！", "clean": "[C1]袁紹[R]の敗北に注意せよ！"}
+{"path": "0/0", "row": 84, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5281411b4332939f91ec8c521b52959a95ba82cc93cb8c8282f08c7d8c828a4a8e6e8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bR、\u001bC2董卓軍\u001bR伏兵の突撃を迎撃開始！", "clean": "[C1]%s[R]、[C2]董卓軍[R]伏兵の突撃を迎撃開始！"}
+{"path": "0/0", "row": 85, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5282cc9473919682c9928d88d382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bRの敗走に注意せよ！", "clean": "[C1]%s[R]の敗走に注意せよ！"}
+{"path": "0/0", "row": 86, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281411b4334939f91ec8c528b92935f1b5282f095958dbd8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC4董卓軍拠点\u001bRを封鎖！", "clean": "[C2]%s[R]、[C4]董卓軍拠点[R]を封鎖！"}
+{"path": "0/0", "row": 87, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "90bc82cc8a4b926982f08fe382e881411b4334939f91ec8c528b92935f1b5282f08aef8f5082b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "西の階段を上り、\u001bC4董卓軍拠点\u001bRを奇襲せよ！", "clean": "西の階段を上り、[C4]董卓軍拠点[R]を奇襲せよ！"}
+{"path": "0/0", "row": 88, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "1b433225731b5282d682cc8aef8f50814190ac8cf78149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bRへの奇襲、成功！", "clean": "[C2]%s[R]への奇襲、成功！"}
+{"path": "0/0", "row": 89, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b966b938c8b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央北東拠点南門\u001bR、開門！", "clean": "[C4]中央北東拠点南門[R]、開門！"}
+{"path": "0/0", "row": 90, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43359c5796431b5282f08e6782c182c481411b43348cd598538ad61b5282cc938a90ce8b4082f0946a89f382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC5弩砲\u001bRを使って、\u001bC4虎牢関\u001bRの投石機を破壊せよ！", "clean": "[C5]弩砲[R]を使って、[C4]虎牢関[R]の投石機を破壊せよ！"}
+{"path": "0/0", "row": 91, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b8b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央拠点南門\u001bR、開門！", "clean": "[C4]中央拠点南門[R]、開門！"}
+{"path": "0/0", "row": 92, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433225731b5282f08c82946a82b581411b43359c5796431b5282f092448ee682b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bRを撃破し、\u001bC5弩砲\u001bRを奪取せよ！", "clean": "[C2]%s[R]を撃破し、[C5]弩砲[R]を奪取せよ！"}
+{"path": "0/0", "row": 93, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281411b433225731b5282cc9473919682c98c83937b8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC2%s\u001bRの敗走に激怒！", "clean": "[C2]%s[R]、[C2]%s[R]の敗走に激怒！"}
+{"path": "0/0", "row": 94, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281411b43359c5796431b5282f0946a89f38149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC5弩砲\u001bRを破壊！", "clean": "[C2]%s[R]、[C5]弩砲[R]を破壊！"}
+{"path": "0/0", "row": 95, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b43348cd598538ad61b5282c91b433225731b528f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bRに\u001bC2%s\u001bR出現！", "clean": "[C4]虎牢関[R]に[C2]%s[R]出現！"}
+{"path": "0/0", "row": 96, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43348cd598538ad61b5282d68cfc82a982a281411b433225731b5282c691ce9bb382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bRへ向かい、\u001bC2%s\u001bRと対峙せよ！", "clean": "[C4]虎牢関[R]へ向かい、[C2]%s[R]と対峙せよ！"}
+{"path": "0/0", "row": 97, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b43348cd598538ad61b5293ec82c981411b4332939f91ec8c521b52959a95ba81418f6f8cbb8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4虎牢関\u001bR南に、\u001bC2董卓軍\u001bR伏兵、出現！", "clean": "[C4]虎牢関[R]南に、[C2]董卓軍[R]伏兵、出現！"}
+{"path": "0/0", "row": 98, "nums": [["a", 1], ["b", 2], ["c", 3]], "raw": "1b433225731b5281411b43348fd58ed4938a93fc926e935f1b5282f095958dbd8149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC2%s\u001bR、\u001bC4衝車投入地点\u001bRを封鎖！", "clean": "[C2]%s[R]、[C4]衝車投入地点[R]を封鎖！"}
+{"path": "0/0", "row": 99, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b433125731b5282c68ba482c9814190bc91a482cc8b92935f82f090a788b382b982e68149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC1%s\u001bRと共に、西側の拠点を制圧せよ！", "clean": "[C1]%s[R]と共に、西側の拠点を制圧せよ！"}
+{"path": "0/0", "row": 100, "nums": [["a", 1], ["b", 1], ["c", 1]], "raw": "9c579643814182b782d782c4946a89f38149", "utf8_ok": false, "cp932_ok": true, "cp932": "弩砲、すべて破壊！", "clean": "弩砲、すべて破壊！"}
+{"path": "0/0", "row": 101, "nums": [["a", 1], ["b", 0], ["c", 0]], "raw": "1b43349286899b8b92935f966b96e51b5281411b43349286899b966b938c8b92935f93ec96e51b5281418a4a96e58149", "utf8_ok": false, "cp932_ok": true, "cp932": "\u001bC4中央拠点北門\u001bR、\u001bC4中央北東拠点南門\u001bR、開門！", "clean": "[C4]中央拠点北門[R]、[C4]中央北東拠点南門[R]、開門！"}
+{"path": "0/0", "row": 102, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 103, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 104, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 105, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 106, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 107, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 108, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 109, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 110, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 111, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 112, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 113, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 114, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 115, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 116, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 117, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 118, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 119, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 120, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 121, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 122, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 123, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 124, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 125, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 126, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/0", "row": 127, "nums": [["a", 0], ["b", -1], ["c", -1]], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 0, "nums": [], "raw": "98418d878c52967b9077", "utf8_ok": false, "cp932_ok": true, "cp932": "連合軍本陣", "clean": "連合軍本陣"}
+{"path": "0/1", "row": 1, "nums": [], "raw": "90bc966889718b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "西防衛拠点", "clean": "西防衛拠点"}
+{"path": "0/1", "row": 2, "nums": [], "raw": "9286899b966889718b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央防衛拠点", "clean": "中央防衛拠点"}
+{"path": "0/1", "row": 3, "nums": [], "raw": "938c966889718b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "東防衛拠点", "clean": "東防衛拠点"}
+{"path": "0/1", "row": 4, "nums": [], "raw": "978c977a8e738a58926e", "utf8_ok": false, "cp932_ok": true, "cp932": "洛陽市街地", "clean": "洛陽市街地"}
+{"path": "0/1", "row": 5, "nums": [], "raw": "90bc90698c528b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "西進軍拠点", "clean": "西進軍拠点"}
+{"path": "0/1", "row": 6, "nums": [], "raw": "9286899b90698c528b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央進軍拠点", "clean": "中央進軍拠点"}
+{"path": "0/1", "row": 7, "nums": [], "raw": "faf690858ad6914f8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前拠点", "clean": "汜水関前拠点"}
+{"path": "0/1", "row": 8, "nums": [], "raw": "98418d878c5295ba97c68cc9", "utf8_ok": false, "cp932_ok": true, "cp932": "連合軍兵糧庫", "clean": "連合軍兵糧庫"}
+{"path": "0/1", "row": 9, "nums": [], "raw": "faf690858ad6", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関", "clean": "汜水関"}
+{"path": "0/1", "row": 10, "nums": [], "raw": "9286899b966b90bc8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央北西拠点", "clean": "中央北西拠点"}
+{"path": "0/1", "row": 11, "nums": [], "raw": "9286899b966b938c8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央北東拠点", "clean": "中央北東拠点"}
+{"path": "0/1", "row": 12, "nums": [], "raw": "9286899b8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央拠点", "clean": "中央拠点"}
+{"path": "0/1", "row": 13, "nums": [], "raw": "9286899b93ec90bc8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南西拠点", "clean": "中央南西拠点"}
+{"path": "0/1", "row": 14, "nums": [], "raw": "9286899b93ec938c8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南東拠点", "clean": "中央南東拠点"}
+{"path": "0/1", "row": 15, "nums": [], "raw": "8cd598538ad6", "utf8_ok": false, "cp932_ok": true, "cp932": "虎牢関", "clean": "虎牢関"}
+{"path": "0/1", "row": 16, "nums": [], "raw": "978c977a8e738a58926e914f", "utf8_ok": false, "cp932_ok": true, "cp932": "洛陽市街地前", "clean": "洛陽市街地前"}
+{"path": "0/1", "row": 17, "nums": [], "raw": "939f91ec8c52967b9077", "utf8_ok": false, "cp932_ok": true, "cp932": "董卓軍本陣", "clean": "董卓軍本陣"}
+{"path": "0/1", "row": 18, "nums": [], "raw": "8cd598538ad6914f8b92935f", "utf8_ok": false, "cp932_ok": true, "cp932": "虎牢関前拠点", "clean": "虎牢関前拠点"}
+{"path": "0/1", "row": 19, "nums": [], "raw": "faf690858ad6914f90bc", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前西", "clean": "汜水関前西"}
+{"path": "0/1", "row": 20, "nums": [], "raw": "faf690858ad6914f938c", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前東", "clean": "汜水関前東"}
+{"path": "0/1", "row": 21, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 22, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 23, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 24, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 25, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 26, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 27, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 28, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 29, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 30, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 31, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 32, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 33, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 34, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 35, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 36, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 37, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 38, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 39, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 40, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 41, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 42, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 43, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 44, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 45, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 46, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 47, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 48, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 49, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 50, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 51, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 52, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 53, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 54, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 55, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 56, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 57, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 58, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/1", "row": 59, "nums": [], "raw": "8dc58f49", "utf8_ok": false, "cp932_ok": true, "cp932": "最終", "clean": "最終"}
+{"path": "0/2", "row": 0, "nums": [], "raw": "98418d878c52967b907793ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "連合軍本陣南門", "clean": "連合軍本陣南門"}
+{"path": "0/2", "row": 1, "nums": [], "raw": "98418d878c52967b907790bc96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "連合軍本陣西門", "clean": "連合軍本陣西門"}
+{"path": "0/2", "row": 2, "nums": [], "raw": "faf690858ad6914f90bc96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前西門", "clean": "汜水関前西門"}
+{"path": "0/2", "row": 3, "nums": [], "raw": "faf690858ad6914f938c96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前東門", "clean": "汜水関前東門"}
+{"path": "0/2", "row": 4, "nums": [], "raw": "9286899b90698c528b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央進軍拠点北門", "clean": "中央進軍拠点北門"}
+{"path": "0/2", "row": 5, "nums": [], "raw": "9286899b966889718b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央防衛拠点北門", "clean": "中央防衛拠点北門"}
+{"path": "0/2", "row": 6, "nums": [], "raw": "faf690858ad6914f8b92935f938c96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前拠点東門", "clean": "汜水関前拠点東門"}
+{"path": "0/2", "row": 7, "nums": [], "raw": "faf690858ad6914f8b92935f90bc96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関前拠点西門", "clean": "汜水関前拠点西門"}
+{"path": "0/2", "row": 8, "nums": [], "raw": "95ba97c68cc990bc96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "兵糧庫西門", "clean": "兵糧庫西門"}
+{"path": "0/2", "row": 9, "nums": [], "raw": "9286899b966b938c8b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央北東拠点南門", "clean": "中央北東拠点南門"}
+{"path": "0/2", "row": 10, "nums": [], "raw": "90bc966889718b92935f938c96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "西防衛拠点東門", "clean": "西防衛拠点東門"}
+{"path": "0/2", "row": 11, "nums": [], "raw": "90bc966889718b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "西防衛拠点南門", "clean": "西防衛拠点南門"}
+{"path": "0/2", "row": 12, "nums": [], "raw": "90bc90698c528b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "西進軍拠点北門", "clean": "西進軍拠点北門"}
+{"path": "0/2", "row": 13, "nums": [], "raw": "90bc90698c528b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "西進軍拠点南門", "clean": "西進軍拠点南門"}
+{"path": "0/2", "row": 14, "nums": [], "raw": "9286899b90698c528b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央進軍拠点南門", "clean": "中央進軍拠点南門"}
+{"path": "0/2", "row": 15, "nums": [], "raw": "9286899b966889718b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央防衛拠点南門", "clean": "中央防衛拠点南門"}
+{"path": "0/2", "row": 16, "nums": [], "raw": "9286899b966b90bc8b92935f938c96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央北西拠点東門", "clean": "中央北西拠点東門"}
+{"path": "0/2", "row": 17, "nums": [], "raw": "9286899b966b90bc8b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央北西拠点南門", "clean": "中央北西拠点南門"}
+{"path": "0/2", "row": 18, "nums": [], "raw": "9286899b8b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央拠点北門", "clean": "中央拠点北門"}
+{"path": "0/2", "row": 19, "nums": [], "raw": "9286899b8b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央拠点南門", "clean": "中央拠点南門"}
+{"path": "0/2", "row": 20, "nums": [], "raw": "9286899b93ec938c8b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南東拠点北門", "clean": "中央南東拠点北門"}
+{"path": "0/2", "row": 21, "nums": [], "raw": "9286899b93ec938c8b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南東拠点南門", "clean": "中央南東拠点南門"}
+{"path": "0/2", "row": 22, "nums": [], "raw": "9286899b93ec90bc8b92935f90bc96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南西拠点西門", "clean": "中央南西拠点西門"}
+{"path": "0/2", "row": 23, "nums": [], "raw": "9286899b93ec90bc8b92935f938c96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "中央南西拠点東門", "clean": "中央南西拠点東門"}
+{"path": "0/2", "row": 24, "nums": [], "raw": "978c977a8e738a58926e96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "洛陽市街地門", "clean": "洛陽市街地門"}
+{"path": "0/2", "row": 25, "nums": [], "raw": "978c977a967b907796e5", "utf8_ok": false, "cp932_ok": true, "cp932": "洛陽本陣門", "clean": "洛陽本陣門"}
+{"path": "0/2", "row": 26, "nums": [], "raw": "938c966889718b92935f93ec96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "東防衛拠点南門", "clean": "東防衛拠点南門"}
+{"path": "0/2", "row": 27, "nums": [], "raw": "938c966889718b92935f966b96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "東防衛拠点北門", "clean": "東防衛拠点北門"}
+{"path": "0/2", "row": 28, "nums": [], "raw": "faf690858ad6", "utf8_ok": false, "cp932_ok": true, "cp932": "汜水関", "clean": "汜水関"}
+{"path": "0/2", "row": 29, "nums": [], "raw": "8cd598538ad6914f8b92935f96e5", "utf8_ok": false, "cp932_ok": true, "cp932": "虎牢関前拠点門", "clean": "虎牢関前拠点門"}
+{"path": "0/2", "row": 30, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 31, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 32, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 33, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 34, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 35, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 36, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 37, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 38, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 39, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 40, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 41, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 42, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 43, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 44, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 45, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 46, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 47, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 48, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 49, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 50, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 51, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 52, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 53, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 54, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 55, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 56, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 57, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 58, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 59, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 60, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 61, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 62, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 63, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 64, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 65, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 66, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 67, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 68, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 69, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 70, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 71, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 72, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 73, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 74, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 75, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 76, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 77, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 78, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 79, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 80, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 81, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 82, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 83, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 84, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 85, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 86, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 87, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 88, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 89, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 90, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 91, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 92, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 93, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 94, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 95, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 96, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 97, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 98, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 99, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 100, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 101, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 102, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 103, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 104, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 105, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 106, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 107, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 108, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 109, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 110, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 111, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 112, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 113, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 114, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 115, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 116, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 117, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 118, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}
+{"path": "0/2", "row": 119, "nums": [], "raw": "", "utf8_ok": true, "cp932_ok": true, "cp932": "", "clean": ""}

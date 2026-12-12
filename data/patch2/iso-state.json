@@ -1,0 +1,12 @@
+{
+ "iso": "C:\\Users\\ranxi\\Documents\\deepseek-harness\\ps3trans\\data\\patch2\\game.zh-v1.iso",
+ "source_iso": "C:\\Users\\ranxi\\Documents\\deepseek-harness\\ps3trans\\Shin Sangoku Musou - Eiketsuden (Japan)\\Shin Sangoku Musou - Eiketsuden (Japan).iso",
+ "source_sha256": "4ec35f9de78d0cfbe9171d6cea692f3c7748c46b173f9eacb70e80692089310d",
+ "source_size": 12891914240,
+ "patched": true,
+ "journal": "C:\\Users\\ranxi\\Documents\\deepseek-harness\\ps3trans\\data\\patch2\\journal-zh-v1.json",
+ "current_sha256": "4f67cd777299e72a2d570992149c090a97b11912f2ba4eb3883029c99880325b",
+ "created": "2026-12-13 00:03:18",
+ "updated": "2026-12-13 00:07:41",
+ "manifest": "C:\\Users\\ranxi\\Documents\\deepseek-harness\\ps3trans\\data\\patch2\\manifest-zh-v1.json"
+}

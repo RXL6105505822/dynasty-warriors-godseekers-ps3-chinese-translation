@@ -1,0 +1,97 @@
+{
+ "scope": "entry1",
+ "unique": 8055,
+ "chars": 91833,
+ "skipped": {
+  "empty": 0,
+  "kata": 2936,
+  "placeholder": 8430
+ },
+ "batches": [
+  {
+   "file": "batches\\entry1_000.jsonl",
+   "rows": 113,
+   "chars": 5533
+  },
+  {
+   "file": "batches\\entry1_001.jsonl",
+   "rows": 474,
+   "chars": 5507
+  },
+  {
+   "file": "batches\\entry1_002.jsonl",
+   "rows": 343,
+   "chars": 5512
+  },
+  {
+   "file": "batches\\entry1_003.jsonl",
+   "rows": 211,
+   "chars": 5551
+  },
+  {
+   "file": "batches\\entry1_004.jsonl",
+   "rows": 197,
+   "chars": 5501
+  },
+  {
+   "file": "batches\\entry1_005.jsonl",
+   "rows": 1647,
+   "chars": 5529
+  },
+  {
+   "file": "batches\\entry1_006.jsonl",
+   "rows": 422,
+   "chars": 5505
+  },
+  {
+   "file": "batches\\entry1_007.jsonl",
+   "rows": 397,
+   "chars": 5508
+  },
+  {
+   "file": "batches\\entry1_008.jsonl",
+   "rows": 240,
+   "chars": 5504
+  },
+  {
+   "file": "batches\\entry1_009.jsonl",
+   "rows": 887,
+   "chars": 5506
+  },
+  {
+   "file": "batches\\entry1_010.jsonl",
+   "rows": 769,
+   "chars": 5509
+  },
+  {
+   "file": "batches\\entry1_011.jsonl",
+   "rows": 630,
+   "chars": 5504
+  },
+  {
+   "file": "batches\\entry1_012.jsonl",
+   "rows": 380,
+   "chars": 5510
+  },
+  {
+   "file": "batches\\entry1_013.jsonl",
+   "rows": 373,
+   "chars": 5512
+  },
+  {
+   "file": "batches\\entry1_014.jsonl",
+   "rows": 349,
+   "chars": 5515
+  },
+  {
+   "file": "batches\\entry1_015.jsonl",
+   "rows": 377,
+   "chars": 5501
+  },
+  {
+   "file": "batches\\entry1_016.jsonl",
+   "rows": 246,
+   "chars": 3626
+  }
+ ]
+}

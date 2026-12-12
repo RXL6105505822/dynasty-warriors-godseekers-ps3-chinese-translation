@@ -1,0 +1,14 @@
+{
+ "scope": "barks",
+ "unique": 1809,
+ "translated": 1809,
+ "missing_batches": [],
+ "missing_ids": [],
+ "errors": [],
+ "empty_zh": [],
+ "unresolved_chars": {},
+ "ok": true,
+ "overrides": {
+  "3": 1916
+ }
+}

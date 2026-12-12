@@ -1,0 +1,240 @@
+{
+ "generated_by": "tools/find_font.py report",
+ "negative_evidence": {
+  "g1n_font_resources": {
+   "entries_scanned": 12462,
+   "found": 0,
+   "note": "KTGL G1N font format signatures 'G1N_0000'/'_N1G0000' searched in every entry"
+  },
+  "utf8tbl_scan": {
+   "entries_scanned": 12462,
+   "hits": 0,
+   "likely_font_tables": 0
+  },
+  "lead_utf8tbl_hunt": {
+   "candidates": 4,
+   "note": "all 4 are binary false positives"
+  },
+  "font_magic_scan": {
+   "entries_scanned": 12462,
+   "G1N_font": 0,
+   "OTTO": 0,
+   "wOFF": 0,
+   "ttcf": 0,
+   "G1H_morph": 0,
+   "font_string_entries": 50,
+   "note": "ASCII raw scan; EBOOT.BIN is SCE-encrypted SELF and not analyzable"
+  },
+  "g1t_inventory": {
+   "groups": 3185,
+   "all_ps3": true,
+   "version_60": true,
+   "texture_types": {
+    "0x08": 957,
+    "0x06": 2034,
+    "0x00": 12,
+    "0x01": 2124
+   },
+   "no_single_channel_alpha_type": true,
+   "top_dims": [
+    [
+     256,
+     256,
+     6,
+     2026
+    ],
+    [
+     256,
+     256,
+     1,
+     796
+    ],
+    [
+     128,
+     256,
+     1,
+     549
+    ],
+    [
+     256,
+     512,
+     8,
+     347
+    ],
+    [
+     128,
+     128,
+     1,
+     344
+    ],
+    [
+     256,
+     128,
+     1,
+     344
+    ],
+    [
+     256,
+     256,
+     8,
+     127
+    ],
+    [
+     512,
+     512,
+     8,
+     97
+    ],
+    [
+     64,
+     256,
+     8,
+     93
+    ],
+    [
+     512,
+     256,
+     1,
+     88
+    ],
+    [
+     128,
+     512,
+     8,
+     78
+    ],
+    [
+     128,
+     2048,
+     8,
+     69
+    ],
+    [
+     128,
+     1024,
+     8,
+     67
+    ],
+    [
+     1024,
+     512,
+     8,
+     40
+    ],
+    [
+     128,
+     128,
+     8,
+     24
+    ]
+   ]
+  }
+ },
+ "text_vs_jisx0213": {
+  "game_text_unique_chars": 2675,
+  "outside_jisx0213_count": 74,
+  "outside_jisx0213": [
+   "\u001b",
+   "璝",
+   "羕"
+  ],
+  "jisx0213_total": 14367,
+  "jisx0213_kanji": 12560,
+  "coverage": {
+   "common_3500": {
+    "set": "现代汉语常用字表 3500",
+    "total": 3500,
+    "direct_in_jisx0213": 2496,
+    "direct_rate": 0.7131,
+    "with_variant_forms": 3450,
+    "with_variant_rate": 0.9857,
+    "needs_rewording": 50,
+    "needs_rewording_chars": "乒乓偷叁叼吆唠唧唬啃啥喳喻嗡嗦嘀嘁嚎垛垮埂够惦挎捅掰揍撵朵榆氢氯泵溉焊盯砸碉碴笤篡赊趴跺踩蹦躲铐锨馍"
+   },
+   "common_3500_kanji": {
+    "set": "常用汉字-汉字部分",
+    "total": 3500,
+    "direct_in_jisx0213": 2496,
+    "direct_rate": 0.7131,
+    "with_variant_forms": 3450,
+    "with_variant_rate": 0.9857,
+    "needs_rewording": 50,
+    "needs_rewording_chars": "乒乓偷叁叼吆唠唧唬啃啥喳喻嗡嗦嘀嘁嚎垛垮埂够惦挎捅掰揍撵朵榆氢氯泵溉焊盯砸碉碴笤篡赊趴跺踩蹦躲铐锨馍"
+   },
+   "gb2312_level1": {
+    "set": "GB2312 一级汉字 3755",
+    "total": 3755,
+    "direct_in_jisx0213": 2677,
+    "direct_rate": 0.7129,
+    "with_variant_forms": 3686,
+    "with_variant_rate": 0.9816,
+    "needs_rewording": 69,
+    "needs_rewording_chars": "趴酞嚎朵沏叁榆醚揍躲跺乓矽叼捅撵锨垮钎够甭呸姬俞碉氢啪喻墒埂盯烯唬焊啃撂氯镍赊酮喳钨篡瞅烩砸挎偷啥泵烷蹦氰耪蹿垛扦溉碴醛嗡酶乒烃惦剁氖翱踩"
+   },
+   "gb2312_all": {
+    "set": "GB2312 全部",
+    "total": 7445,
+    "direct_in_jisx0213": 5023,
+    "direct_rate": 0.6747,
+    "with_variant_forms": 6885,
+    "with_variant_rate": 0.9248,
+    "needs_rewording": 560,
+    "needs_rewording_chars": "酞⒘蝰镲砼氪钽ㄤ嗲⒇嘀┮轷⒍咂硐哌ㄦ叁凇呋峁粑钼砩ㄑ萜硭肽蛘⒙憷犟坶镨撸┹卟砟矽踮瀵礤碹痦咚撵舭铕筻羟犏┅≯┭肷呸孓咝鬏笸氘俞毽┲∷碉嗍⒏苊肀墒佴嚯馊┄唠ㄩ烯氇弪汆嗯鳋铼礓橥镍╄蒈赊搋焓ㄐㄛ鳓砜钨锝汩劐ㄞ塥ㄍ嗥噼┵┊锿铥氰耪⑿垛磙踺碴醛┉毪躜鲺锏猁羰⑾烃锛ㄓ锎绱氖骒ㄝ嘣蟮鐾╇踩⑹趴臌滗⑼砘⊙⒑沏熵癔煸睃铟樘蛐胂膪咣嘭≮甏醚㈨锫崞胨吲巯㈠唣┈⒖㈥赕堇叼唷耱钌┎⑶┇┖胬嫫嗪氚岽孬锨筘孢嘟垮钎够糌⒆軎≤亓ㄚ酰蝽⒛ㄙ擀恹鞔馍啪舾唑⑵噗铞哧ㄘ盯⒋ㄉ炝╈钷岍岙趔尴┚苘╉崮╁嗬铽≌吆黢唿锕篡妞煲╆酯醣氡噙┞旯┆ㄥ礅ㄆ氆腈氕ㄇ嫘泵蟛箅┱∏蹦疃铒羧镅朐舯⒓铐╅啵ㄊ劁垴泶￠酶搌苄剁呔焐囔╃翱⒚肼嚎怄朵愣⑺ㄒ铹熘摞镄╀嵴ㄠ嬷榆⒒≥┑糨姘裣耩萘⒂揍簖嘁⑻嘧蟑┟乓╊轱㈧捅塄ㄎ锪⒎甙膦暨咴锞筢ㄟ┋啶戥鞒尜夼煺哚蒎嵛旮ㄔ∑埂㈣骺骱杩ㄡ攥⒗钪㈢咔⒄伢氯ㄕ裉⑸潲龇喵掰嗖镎酮喳嗦揞哞岜脎钅槔￡墚犸ㄖ烩砸鹱┧挎┩馕烀唧偷㈦嚓凼噘婊蹿鲅ㄜ芏馓腙⑴⒊嗡朊乒喱噻ㄈ⒔⒉莰嘌吣碜┕裢⒁┶㈤镩戤唰ㄣ蜢蔸涠吖┺瘐唛箢茚笤⒀耥趿躲跺┙讠嘞脒⒕腚癍ㄨ铷禚哝⒐摁肟猸纟砹撖⑽伲ㄢ⒃锍ㄗ甭┽尥钚姬搛埯虼⒅钔塬哏氽呲狍嗵锼┢氢喻窨喹┦澉髡犋唬焊钸啃髂撂⒌⑷蔻獾骣煳㈡仉啷崾嗨漤ㄋ巅┍瞅∶鹛狨嵫啕ㄌㄅ┒蟓┪蚺眍铴啥僬碥锆烷胩┾馇佧叻扦溉醌㈩尕脲锔ㄏˉ┡搡惦龅酐ㄧ镥褡哐⒈"
+   },
+   "game_text": {
+    "set": "游戏原文用字",
+    "total": 2675,
+    "direct_in_jisx0213": 2672,
+    "direct_rate": 0.9989,
+    "with_variant_forms": 2672,
+    "with_variant_rate": 0.9989,
+    "needs_rewording": 3,
+    "needs_rewording_chars": "\u001b璝羕"
+   }
+  },
+  "sample_zh_game": {
+   "chars": 615,
+   "direct": 458,
+   "direct_rate": 0.7447,
+   "with_variants": 615,
+   "with_variants_rate": 1.0,
+   "missing": ""
+  }
+ },
+ "jisx0213": {
+  "total": 14367,
+  "classes": {
+   "other": 1324,
+   "kanji": 12724,
+   "katakana": 96,
+   "punct_fullwidth": 131,
+   "hiragana": 91,
+   "ascii": 1
+  },
+  "plane1": {
+   "total": 8772,
+   "classes": {
+    "other": 938,
+    "kanji": 7516,
+    "katakana": 96,
+    "punct_fullwidth": 131,
+    "hiragana": 91
+   }
+  },
+  "contains_jisx0208": {
+   "total": 6879,
+   "jisx0213_contains_all": true
+  },
+  "added_vs_jisx0208": {
+   "total": 7488,
+   "classes": {
+    "other": 1092,
+    "kanji": 6368,
+    "katakana": 6,
+    "punct_fullwidth": 17,
+    "hiragana": 4,
+    "ascii": 1
+   }
+  }
+ }
+}

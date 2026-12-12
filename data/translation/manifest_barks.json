@@ -1,0 +1,47 @@
+{
+ "scope": "barks",
+ "unique": 1809,
+ "chars": 36515,
+ "skipped": {
+  "empty": 0,
+  "kata": 42,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\barks_000.jsonl",
+   "rows": 284,
+   "chars": 6007
+  },
+  {
+   "file": "batches\\barks_001.jsonl",
+   "rows": 289,
+   "chars": 6007
+  },
+  {
+   "file": "batches\\barks_002.jsonl",
+   "rows": 294,
+   "chars": 6012
+  },
+  {
+   "file": "batches\\barks_003.jsonl",
+   "rows": 288,
+   "chars": 6005
+  },
+  {
+   "file": "batches\\barks_004.jsonl",
+   "rows": 333,
+   "chars": 6020
+  },
+  {
+   "file": "batches\\barks_005.jsonl",
+   "rows": 296,
+   "chars": 6006
+  },
+  {
+   "file": "batches\\barks_006.jsonl",
+   "rows": 25,
+   "chars": 458
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "entries": [
+  {
+   "index": 1,
+   "file": "zh/00001_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 21268,
+   "file": "zh/21268_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21269,
+   "file": "zh/21269_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 21270,
+   "file": "zh/21270_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21271,
+   "file": "zh/21271_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21272,
+   "file": "zh/21272_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21273,
+   "file": "zh/21273_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21274,
+   "file": "zh/21274_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21275,
+   "file": "zh/21275_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21276,
+   "file": "zh/21276_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21277,
+   "file": "zh/21277_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 21278,
+   "file": "zh/21278_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 21279,
+   "file": "zh/21279_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21280,
+   "file": "zh/21280_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21281,
+   "file": "zh/21281_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21282,
+   "file": "zh/21282_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21283,
+   "file": "zh/21283_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21284,
+   "file": "zh/21284_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21285,
+   "file": "zh/21285_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21286,
+   "file": "zh/21286_new.bin",
+   "keep_compression": true,
+   "strategy": "auto"
+  },
+  {
+   "index": 21287,
+   "file": "zh/21287_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 21368,
+   "file": "zh/21368_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 22370,
+   "file": "zh/22370_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  },
+  {
+   "index": 4,
+   "file": "zh/00004_new.bin",
+   "keep_compression": false,
+   "strategy": "auto"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "scope": "tutorial",
+ "unique": 680,
+ "chars": 14366,
+ "skipped": {
+  "empty": 0,
+  "kata": 0,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\tutorial_000.jsonl",
+   "rows": 308,
+   "chars": 6019
+  },
+  {
+   "file": "batches\\tutorial_001.jsonl",
+   "rows": 266,
+   "chars": 6017
+  },
+  {
+   "file": "batches\\tutorial_002.jsonl",
+   "rows": 106,
+   "chars": 2330
+  }
+ ]
+}

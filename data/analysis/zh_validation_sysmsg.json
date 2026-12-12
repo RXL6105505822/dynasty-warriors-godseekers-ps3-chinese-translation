@@ -1,0 +1,14 @@
+{
+ "scope": "sysmsg",
+ "unique": 208,
+ "translated": 208,
+ "missing_batches": [],
+ "missing_ids": [],
+ "errors": [],
+ "empty_zh": [],
+ "unresolved_chars": {},
+ "ok": true,
+ "overrides": {
+  "16732": 211
+ }
+}

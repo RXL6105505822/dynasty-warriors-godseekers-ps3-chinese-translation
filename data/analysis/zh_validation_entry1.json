@@ -1,0 +1,14 @@
+{
+ "scope": "entry1",
+ "unique": 8055,
+ "translated": 8055,
+ "missing_batches": [],
+ "missing_ids": [],
+ "errors": [],
+ "empty_zh": [],
+ "unresolved_chars": {},
+ "ok": true,
+ "overrides": {
+  "1": 9322
+ }
+}

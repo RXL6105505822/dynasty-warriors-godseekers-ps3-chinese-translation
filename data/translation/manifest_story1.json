@@ -1,0 +1,27 @@
+{
+ "scope": "story1",
+ "unique": 590,
+ "chars": 13430,
+ "skipped": {
+  "empty": 0,
+  "kata": 9,
+  "placeholder": 0
+ },
+ "batches": [
+  {
+   "file": "batches\\story1_000.jsonl",
+   "rows": 222,
+   "chars": 5500
+  },
+  {
+   "file": "batches\\story1_001.jsonl",
+   "rows": 231,
+   "chars": 5505
+  },
+  {
+   "file": "batches\\story1_002.jsonl",
+   "rows": 137,
+   "chars": 2425
+  }
+ ]
+}
