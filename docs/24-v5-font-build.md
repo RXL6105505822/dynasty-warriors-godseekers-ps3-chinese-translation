@@ -40,6 +40,21 @@
   `PAT: Applied patch (... description='Chinese font v5' ...) (<- 680)` → **补丁已应用**；
   游戏正常启动（52,725 行日志，无崩溃）。
 
+## 1.6 实机反馈与修复（重要）
+
+首次 v5 实机截图显示：设置界面只有少量已有字和 NPC 正常，新字全部 `※`。
+
+**原因**：EBOOT 字符码表里 UTF-8 字节是**右对齐**存放在 u32 中
+（例：`设` = `00 E8 AE BE` → `0x00E8AEBE`；ASCII 'A' = `0x00000041`），
+而 `build_font_plan.py` 错误地做了**左对齐**（补零在右，如 `0xE8AEBE00`），
+导致 680 个新字的码表值全部对不上文本，只有未改动的老字正常。
+
+**修复**：改为 `val = int.from_bytes(utf8_bytes, "big")`，重新生成 patch.yml 并已重新安装到 RPCS3；
+headless 日志确认 `PAT: Applied patch ... (<- 680)`，等待实机复核。
+
+> 若修复后仍有部分新字 `※`，下一步会考虑字符表可能被引擎用于**二分查找**
+>（原表除前 7 个控制码外基本按码位升序），需要把目标字符集按序重新分配到槽位并整表改写（2,721 条 patch）。
+
 ## 2. 下一步：实机验证
 
 请用 RPCS3 启动 `data/patch2/game.zh-v5.iso`（补丁文件已放入 RPCS3 的 `patches/` 与 `config/patch_config.yml`），检查：
