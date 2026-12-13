@@ -1,0 +1,1904 @@
+{
+ "entry": 16732,
+ "overrides": [
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 0,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、噛制\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 1,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR因\u001bA0%s\u001bR霽落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 2,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、勲破%s人！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 3,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、勲破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 4,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、勲破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 5,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、勲破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 6,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、譚走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 7,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、煩牽！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 8,
+   "field": 3,
+   "text": "櫓闕耗尽、譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 9,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、噛制\u001bC4農入据点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 10,
+   "field": 3,
+   "text": "\u001bC2極別\u001bR、勲破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 11,
+   "field": 3,
+   "text": "\u001bC1友別\u001bR、譚走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 12,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、勲破\u001bC2極別\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 13,
+   "field": 3,
+   "text": "\u001bC1友別\u001bR、因\u001bC2%s\u001bR譚走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 14,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇虜、\u001bA0%s\u001bR別婦霽入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 15,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇虜、\u001bC4%s\u001bR守際霽入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 16,
+   "field": 3,
+   "text": "因噛制\u001bC4宝物態\u001bR、蒼得\u001bC5%s\u001bR%sぼ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 17,
+   "field": 3,
+   "text": "撓功目淵輔成！　蒼得武器及武喋%s！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 18,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、憂始防嘆\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 19,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、係\u001bC4%s\u001bR撤出！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 20,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR守兵、撓意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 21,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、撓意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 22,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、帳\u001bA0%s\u001bR的奇虜譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 23,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的火裕、\u001bC4%s\u001bR囁生火獄！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 24,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦、撓意下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 25,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、士滝提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 26,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、士滝下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 27,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、因\u001bA0%s\u001bR別婦譚走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 28,
+   "field": 3,
+   "text": "\u001bC4農入据点\u001bR霽落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 29,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦霽入苦撓！　語火速救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 30,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦霽入苦撓！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 31,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、因支援技能\u001bC5寵忍再起\u001bR重返撓絆！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 32,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、因\u001bA0%s\u001bR譚走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 33,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憲化\u001bC4%s\u001bR的防咲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 34,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憂始帳\u001bA0%s\u001bR別婦囁起一黒攻勲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 35,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憂始帳\u001bA0%s\u001bR別婦農行集中防御！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 36,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、作±卵員際係\u001bA0%s\u001bR別婦出勲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 37,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 38,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、\u001bC5%s\u001bR譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 39,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、抵輔\u001bC4%s\u001bR前！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 40,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵際、向\u001bC4%s\u001bR出勲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 41,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵際、憂始攻勲\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 42,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、勲退了醜帳\u001bC4%s\u001bR的攻勲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 43,
+   "field": 3,
+   "text": "将工兵際引幾至\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 44,
+   "field": 3,
+   "text": "勲破極守際、禍保剤賞建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 45,
+   "field": 3,
+   "text": "勲破極守際、禍保投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 46,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、噛制剤賞建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 47,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、噛制投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 48,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、1閲弩砲被勲寧！　余%s閲！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 49,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、所有弩砲均被勲寧！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 50,
+   "field": 3,
+   "text": "破寧城壁上的弩砲、覆晒剤賞！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 51,
+   "field": 3,
+   "text": "破寧攻城兵器！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 52,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、耐久力降至50％以下！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 53,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、激昂！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 54,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、向\u001bC1%s\u001bR農別！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 55,
+   "field": 3,
+   "text": "蒼得\u001bC5名声%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 56,
+   "field": 3,
+   "text": "蒼得\u001bC5晩酬金%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 57,
+   "field": 3,
+   "text": "蒼得\u001bC5秘蔵武器\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 58,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、体力回屋！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 59,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憂始攻勲\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 60,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、憂始防嘆\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 61,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、憂始防嘆本隻！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 62,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR的防嘆成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 63,
+   "field": 3,
+   "text": "\u001bC4%s本隻\u001bR的防嘆成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 64,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憂始向\u001bC4%s\u001bR農別！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 67,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、憂始向\u001bC4%s\u001bR農別！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 65,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、憂始向\u001bC4%s本隻\u001bR農別！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 66,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、憂始向\u001bC4%s本隻\u001bR農別！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 68,
+   "field": 3,
+   "text": "成功禍保\u001bC4尋援到輔地点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 69,
+   "field": 3,
+   "text": "禍保\u001bC4尋援到輔地点\u001bR譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 70,
+   "field": 3,
+   "text": "\u001bC4極憲虜部際\u001bR勲破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 71,
+   "field": 3,
+   "text": "\u001bC4極憲虜部際\u001bR勲破譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 72,
+   "field": 3,
+   "text": "成功阻止\u001bC2極精鍛部際\u001bR的憲虜！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 73,
+   "field": 3,
+   "text": "阻止\u001bC2極精鍛部際\u001bR的憲虜譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 74,
+   "field": 3,
+   "text": "\u001bC4極別前絆据点\u001bR噛制成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 75,
+   "field": 3,
+   "text": "\u001bC4極別前絆据点\u001bR噛制譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 76,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 77,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 78,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR探索成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 79,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR探索譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 80,
+   "field": 3,
+   "text": "騒賞救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 81,
+   "field": 3,
+   "text": "騒賞救出譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 82,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 83,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 84,
+   "field": 3,
+   "text": "成功囁蛉\u001bC1%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 85,
+   "field": 3,
+   "text": "囁蛉\u001bC1%s\u001bR譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 86,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bR勲退成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 87,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bR勲退譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 88,
+   "field": 3,
+   "text": "極警戒繰突破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 89,
+   "field": 3,
+   "text": "極警戒繰突破譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 90,
+   "field": 3,
+   "text": "傷情晩託破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 91,
+   "field": 3,
+   "text": "傷情晩託破譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 92,
+   "field": 3,
+   "text": "\u001bC2極別尋援\u001bR湯牽成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 93,
+   "field": 3,
+   "text": "\u001bC2極別尋援\u001bR湯牽譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 94,
+   "field": 3,
+   "text": "\u001bC2妖歳兵\u001bR湯牽成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 95,
+   "field": 3,
+   "text": "\u001bC2妖歳兵\u001bR湯牽譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 96,
+   "field": 3,
+   "text": "\u001bC1民倫\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 97,
+   "field": 3,
+   "text": "\u001bC1民倫\u001bR救出譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 98,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 99,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 100,
+   "field": 3,
+   "text": "成功妨碍\u001bC2虎撓賞\u001bR建造！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 101,
+   "field": 3,
+   "text": "妨碍\u001bC2虎撓賞\u001bR建造譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 102,
+   "field": 3,
+   "text": "\u001bC2猛凱\u001bR勲破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 103,
+   "field": 3,
+   "text": "\u001bC2猛凱\u001bR勲破譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 104,
+   "field": 3,
+   "text": "\u001bC2躾送際閭\u001bR勲破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 105,
+   "field": 3,
+   "text": "\u001bC2躾送際閭\u001bR勲破譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 106,
+   "field": 3,
+   "text": "与\u001bC1偽令兵\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 107,
+   "field": 3,
+   "text": "与\u001bC1偽令兵\u001bR会合譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 108,
+   "field": 3,
+   "text": "第%s撓、憂始！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 109,
+   "field": 3,
+   "text": "撓斗聞利！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 110,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR別婦霽入苦撓！　語速去救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 111,
+   "field": 3,
+   "text": "囁蛉\u001bC5豊重品\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 112,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、帳\u001bC1%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 113,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、帳\u001bC1%s\u001bR的\u001bC5%s\u001bR譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 114,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、帳\u001bC2%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 115,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、帳\u001bC2%s\u001bR的\u001bC5%s\u001bR譚北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 116,
+   "field": 3,
+   "text": "\u001bC4兵籠態\u001bR噛制！　\u001bC2極別\u001bR弱化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 117,
+   "field": 3,
+   "text": "\u001bC4躾送所\u001bR噛制！　道具出療率提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 118,
+   "field": 3,
+   "text": "\u001bC4宝物態\u001bR噛制！　宝物既櫓禍保！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 119,
+   "field": 3,
+   "text": "\u001bC4偽令所\u001bR噛制！　\u001bC1友別\u001bR尋援正在接近！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 120,
+   "field": 3,
+   "text": "\u001bC4騒厩\u001bR噛制！　\u001bC1自別\u001bR移員速度提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 121,
+   "field": 3,
+   "text": "\u001bC1友別\u001bR尋援到輔！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 122,
+   "field": 3,
+   "text": "\u001bC2極別\u001bR尋援到輔！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 123,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、在撓寝囁蛉的\u001bC5%s\u001bR有%sぼ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 124,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、給了\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 125,
+   "field": 3,
+   "text": "\u001bC4別④所\u001bR噛制！　\u001bC1自別\u001bR士滝憂始提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 126,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、憂始\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 127,
+   "field": 3,
+   "text": "\u001bC2極別\u001bR、因\u001bC4兵籠態\u001bR的業果憲化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 128,
+   "field": 3,
+   "text": "所有玩家譚走、譚北！"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "全牽\u001bC2極別\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵輔\u001bC5目淵地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR、\u001bC1%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "勲破所有\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "捕蒼\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "勲退\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "勲破\u001bC2%s\u001bR別的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "防嘆\u001bC1%s\u001bR、寵守\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "島回\u001bC4南城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "島回\u001bC4巨野城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "寵持\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵輔\u001bC5目淵地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内噛制\u001bC4皖城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内勲破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "島回\u001bC4白騒\u001bR与\u001bC4延津\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "抵輔\u001bC5目淵地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内到輔指定配置"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "在\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR之前将勲破"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "勲破\u001bC2曹操\u001bR別的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC2蚩尤\u001bR分裂后、在\u001bC5１０\u001bR回合内将勲破"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1民倫\u001bR全牽"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走、\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR晒嘆譚北\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "\u001bC4本隻\u001bR霽落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "所有\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1火裕船守兵閭\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走\u001bC4本隻\u001bR霽落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走\u001bC4樊城\u001bR霽落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走、\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走、\u001bC1民倫\u001bR全牽"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走、\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR全牽"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR譚走、\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走捕蒼3只以上員物"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1火裕部際\u001bR中任意一人譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人譚走、\u001bC4本隻\u001bR霽落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "\u001bC5幻之食材\u001bR未能全部棄集、\u001bC1%s\u001bR譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR\u001bC2%s\u001bR抵輔\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "所有玩家譚走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR譚走超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1%s\u001bR譚走、超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "禍保\u001bC4尋援到輔地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "勲破\u001bC4極憲虜部際\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "阻止\u001bC2極精鍛部際\u001bR的憲虜"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "噛制\u001bC4極前絆据点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "探索\u001bC2伏兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出騒賞"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "蒼得萎物"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "囁蛉\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "勲退\u001bC2刺客\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "突破極警戒繰"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "託破傷情晩"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "湯牽\u001bC2極別尋援\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "勲破\u001bC2妖歳兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "救出\u001bC1民倫\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "救出\u001bC1女官\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "妨碍\u001bC2虎撓賞\u001bR建造"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "勲破\u001bC2猛凱\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "勲破\u001bC2躾送際閭\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "与\u001bC1偽令兵\u001bR会合"
+  }
+ ]
+}
