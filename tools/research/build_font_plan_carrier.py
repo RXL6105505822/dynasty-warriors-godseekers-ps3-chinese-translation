@@ -48,12 +48,46 @@ def render_glyph(ch, font, cell=32):
 
 def main():
     os.makedirs(OUT_MAPS, exist_ok=True)
+    # extra translations for UI labels v4 left untranslated (entry1 path (0,4), field 0)
+    EXTRA4 = {
+        0: "是", 1: "否",
+        9: "存档1", 10: "存档2", 11: "存档3",
+        16: "开", 17: "关",
+        20: "有", 21: "无",
+        29: "全部",
+        34: "PS Vita TV模式",
+        45: "声音测试",
+        46: "随机",
+        50: "的",
+        64: "道具", 65: "技能", 68: "蓄力",
+        85: "旁白",
+        92: "全部",
+        109: "回合", 110: "伤害",
+        115: "道具",
+        118: "完成回合",
+        146: "世界地图",
+        150: "剧情剧本",
+        426: "全部",
+        657: "读取此存档",
+        658: "保存到此存档位",
+        662: "没有存档数据",
+        918: "风暴突袭", 919: "可变反击", 921: "跳跃",
+        958: "风暴突袭", 959: "可变反击",
+        961: "动作", 962: "系统",
+        1295: "结局",
+    }
+    entry1_path = os.path.abspath(os.path.join(PROJ, "data", "translation", "patch_map_entry1_entry1.json"))
     # 1) convert translated texts, collect charsets
     T2 = set()
     ov = set()
     converted = {}
     for p in V4_MAPS:
         d = json.load(open(p, encoding="utf-8"))
+        if os.path.abspath(p) == entry1_path:
+            have = {(tuple(o["path"]), o["row"], o["field"]) for o in d["overrides"]}
+            for row, txt in EXTRA4.items():
+                if (tuple([0, 4]), row, 0) not in have:
+                    d["overrides"].append({"path": [0, 4], "row": row, "field": 0, "text": txt})
         for o in d.get("overrides", []):
             # system/online messages (entry1 path 0,0) are drawn with the large system font,
             # whose atlas we cannot repaint yet -> keep v4 borrowed-char text (all original glyphs)
@@ -132,6 +166,24 @@ def main():
         img = render_glyph(ch, font)
         img = img.resize((rw, rh), Image.LANCZOS)
         blob = fb.write_alpha_region(blob, w, h, u, v, rw, rh, img, white_rgb=True)
+
+    # 3b) repaint CJK characters that already exist in the font, so all translated CJK
+    # uses the same font family (Noto Sans SC) instead of mixing original glyphs + Noto
+    def is_cjk(c):
+        o = ord(c)
+        return 0x3400 <= o <= 0x9FFF or 0xF900 <= o <= 0xFAFF or 0x20000 <= o <= 0x2FFFF
+
+    repainted = 0
+    for ch in sorted(T2):
+        s = C.get(ch)
+        if s is None or not is_cjk(ch):
+            continue
+        u, v, rw, rh = [int(round(x)) for x in s["rect"]]
+        img = render_glyph(ch, font)
+        img = img.resize((rw, rh), Image.LANCZOS)
+        blob = fb.write_alpha_region(blob, w, h, u, v, rw, rh, img, white_rgb=True)
+        repainted += 1
+    print("repainted existing CJK glyphs:", repainted)
     im2 = fb.decode_atlas(blob, w, h)
     # verification montage
     cols, cell = 20, 48
