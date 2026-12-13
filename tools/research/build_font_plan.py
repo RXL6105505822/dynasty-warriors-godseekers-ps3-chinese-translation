@@ -100,7 +100,8 @@ def main():
              "    Patch Version: 1.0", "    Patch:"]
     for a in assignments:
         enc = a["new_char"].encode("utf-8")
-        val = int.from_bytes(enc + b"\x00" * (4 - len(enc)), "big")
+        # EBOOT char table stores UTF-8 bytes right-aligned in a big-endian u32
+        val = int.from_bytes(enc, "big")
         va = TABLE_VA + a["table_index"] * 4
         lines.append(f"      - [ be32, 0x{va:08X}, 0x{val:08X} ]")
     open(os.path.join(PATCHDIR, f"{SERIAL}_patch.yml"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
