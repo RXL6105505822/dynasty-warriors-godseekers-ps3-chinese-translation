@@ -128,7 +128,10 @@
 
 ### R1（首选）：官方 PS4/PS Vita 中文版字体资源提取/移植
 
-> **状态（2026-12-13）**：PSV 官方繁中版已成功解包（普通 ZIP，无需 Vita3K），LINKDATA 为小端 KTGL、
+> **状态（2026-12-13）**：字体系统已完整定位（EBOOT 字码表+矩形表 + LINKDATA #7 DXT5 alpha 图集），
+> 详见 docs/20-font-system-located.md；PSV 官方繁中版字体表（3,214 字形）也已解析。以下为原始调研记录。
+>
+> PSV 官方繁中版已成功解包（普通 ZIP，无需 Vita3K），LINKDATA 为小端 KTGL、
 > 官方繁中文本已确认可提取；字体资源定位进行中，详见 docs/18-psv-official-assets.md。
 
 - 目标：解包官方中文版（PS4 CUSA06349 或 PSV 亚版中文），用成熟工具（pkg_pfs_tool / psvpfstools）
