@@ -13,3 +13,6 @@ __pycache__/
 
 # 临时文件
 *.tmp
+
+# 调研用的游戏素材派生图片（仅本地，不提交）
+data/font/research/
