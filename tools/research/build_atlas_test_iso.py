@@ -26,6 +26,10 @@ def main():
     out = os.path.join(PROJ, "data", "patch2", "test-atlas.iso")
     if "--out" in args:
         out = args[args.index("--out") + 1]
+    source = V4
+    if "--source-iso" in args:
+        source = args[args.index("--source-iso") + 1]
+    inplace = "--inplace" in args
     payload = open(payload_path, "rb").read()
 
     entries = repack.load_idx(ORIG_IDX)
@@ -33,7 +37,7 @@ def main():
     print("entry #%d: off=%#x inflated=%d stored=%d compressed=%d" %
           (entry, e["offset"], e["inflated"], e["stored"], e["compressed"]))
 
-    img = iso_patch.UdfImage(V4)
+    img = iso_patch.UdfImage(source)
     try:
         bin_info = img.file_info("PS3_GAME/USRDIR/LINKDATA.BIN")
         idx_info = img.file_info("PS3_GAME/USRDIR/LINKDATA.IDX")
@@ -43,7 +47,7 @@ def main():
     finally:
         img.close()
 
-    with open(V4, "rb") as f:
+    with open(source, "rb") as f:
         rec = b""
         for a, ln in idx_ranges:
             f.seek(a)
@@ -63,16 +67,20 @@ def main():
 
     offs = sorted({ent["offset"] for ent in entries if ent["inflated"] > 0})
     idx = offs.index(e["offset"])
-    slot = (offs[idx + 1] - e["offset"]) if idx + 1 < len(offs) else (os.path.getsize(V4) - e["offset"])
+    slot = (offs[idx + 1] - e["offset"]) if idx + 1 < len(offs) else (os.path.getsize(source) - e["offset"])
     print("slot size", slot, "needed", rep["stored"])
     if rep["stored"] > slot:
         raise SystemExit("new stored does not fit in original slot")
 
     new_rec = struct.pack(">QQQQ", e["offset"], rep["inflated"], rep["stored"], 1)
-    if os.path.exists(out):
-        os.remove(out)
-    print("copying", V4, "->", out)
-    shutil.copyfile(V4, out)
+    if not inplace:
+        if os.path.exists(out):
+            os.remove(out)
+        print("copying", source, "->", out)
+        shutil.copyfile(source, out)
+    else:
+        out = source
+        print("in-place patch:", out)
     with open(out, "r+b") as f:
         pos = 0
         for a, ln in stored_ranges:

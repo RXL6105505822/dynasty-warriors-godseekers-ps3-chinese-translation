@@ -1,0 +1,1904 @@
+{
+ "entry": 16732,
+ "overrides": [
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 0,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、压制\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 1,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR因\u001bA0%s\u001bR陷落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 2,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、击破%s人！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 3,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、击破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 4,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、击破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 5,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、击破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 6,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、败走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 7,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、溃灭！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 8,
+   "field": 3,
+   "text": "时间耗尽、败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 9,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、压制\u001bC4进入据点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 10,
+   "field": 3,
+   "text": "\u001bC2敌军\u001bR、击破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 11,
+   "field": 3,
+   "text": "\u001bC1友军\u001bR、败走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 12,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、击破\u001bC2敌军\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 13,
+   "field": 3,
+   "text": "\u001bC1友军\u001bR、因\u001bC2%s\u001bR败走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 14,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇袭、\u001bA0%s\u001bR军团陷入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 15,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇袭、\u001bC4%s\u001bR守队陷入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 16,
+   "field": 3,
+   "text": "因压制\u001bC4宝物库\u001bR、获得\u001bC5%s\u001bR%s个！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 17,
+   "field": 3,
+   "text": "战功目标达成！　获得武器及武勋%s！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 18,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、开始防卫\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 19,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、从\u001bC4%s\u001bR撤出！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 20,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR守兵、战意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 21,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、战意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 22,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、对\u001bA0%s\u001bR的奇袭败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 23,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的火计、\u001bC4%s\u001bR发生火灾！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 24,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团、战意下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 25,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、士气提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 26,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、士气下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 27,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、因\u001bA0%s\u001bR军团败走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 28,
+   "field": 3,
+   "text": "\u001bC4进入据点\u001bR陷落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 29,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团陷入苦战！　请火速救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 30,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团陷入苦战！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 31,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、因支援技能\u001bC5坚忍再起\u001bR重返战线！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 32,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、因\u001bA0%s\u001bR败走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 33,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、强化\u001bC4%s\u001bR的防务！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 34,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、开始对\u001bA0%s\u001bR军团发起一齐攻击！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 35,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、开始对\u001bA0%s\u001bR军团进行集中防御！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 36,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、作为别动队从\u001bA0%s\u001bR军团出击！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 37,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 38,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、\u001bC5%s\u001bR败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 39,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、抵达\u001bC4%s\u001bR前！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 40,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵队、向\u001bC4%s\u001bR出击！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 41,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵队、开始攻击\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 42,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、击退了针对\u001bC4%s\u001bR的攻击！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 43,
+   "field": 3,
+   "text": "将工兵队引导至\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 44,
+   "field": 3,
+   "text": "击破敌守队、确保冲车建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 45,
+   "field": 3,
+   "text": "击破敌守队、确保投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 46,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、压制冲车建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 47,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、压制投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 48,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、1门弩砲被击坏！　余%s门！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 49,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、所有弩砲均被击坏！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 50,
+   "field": 3,
+   "text": "破坏城壁上的弩砲、覆护冲车！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 51,
+   "field": 3,
+   "text": "破坏攻城兵器！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 52,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR、耐久力降至50％以下！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 53,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、激昂！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 54,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、向\u001bC1%s\u001bR进军！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 55,
+   "field": 3,
+   "text": "获得\u001bC5名声%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 56,
+   "field": 3,
+   "text": "获得\u001bC5报酬金%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 57,
+   "field": 3,
+   "text": "获得\u001bC5秘藏武器\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 58,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、体力回复！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 59,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、开始攻击\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 60,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、开始防卫\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 61,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、开始防卫本阵！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 62,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR的防卫成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 63,
+   "field": 3,
+   "text": "\u001bC4%s本阵\u001bR的防卫成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 64,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、开始向\u001bC4%s\u001bR进军！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 67,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR、开始向\u001bC4%s\u001bR进军！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 65,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、开始向\u001bC4%s本阵\u001bR进军！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 66,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR、开始向\u001bC4%s本阵\u001bR进军！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 68,
+   "field": 3,
+   "text": "成功确保\u001bC4增援到达地点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 69,
+   "field": 3,
+   "text": "确保\u001bC4增援到达地点\u001bR败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 70,
+   "field": 3,
+   "text": "\u001bC4敌强袭部队\u001bR击破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 71,
+   "field": 3,
+   "text": "\u001bC4敌强袭部队\u001bR击破败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 72,
+   "field": 3,
+   "text": "成功阻止\u001bC2敌精锐部队\u001bR的强袭！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 73,
+   "field": 3,
+   "text": "阻止\u001bC2敌精锐部队\u001bR的强袭败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 74,
+   "field": 3,
+   "text": "\u001bC4敌军前线据点\u001bR压制成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 75,
+   "field": 3,
+   "text": "\u001bC4敌军前线据点\u001bR压制败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 76,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 77,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 78,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR探索成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 79,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR探索败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 80,
+   "field": 3,
+   "text": "马车救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 81,
+   "field": 3,
+   "text": "马车救出败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 82,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 83,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 84,
+   "field": 3,
+   "text": "成功发见\u001bC1%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 85,
+   "field": 3,
+   "text": "发见\u001bC1%s\u001bR败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 86,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bR击退成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 87,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bR击退败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 88,
+   "field": 3,
+   "text": "敌警戒网突破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 89,
+   "field": 3,
+   "text": "敌警戒网突破败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 90,
+   "field": 3,
+   "text": "伪情报识破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 91,
+   "field": 3,
+   "text": "伪情报识破败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 92,
+   "field": 3,
+   "text": "\u001bC2敌军增援\u001bR歼灭成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 93,
+   "field": 3,
+   "text": "\u001bC2敌军增援\u001bR歼灭败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 94,
+   "field": 3,
+   "text": "\u001bC2妖术兵\u001bR歼灭成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 95,
+   "field": 3,
+   "text": "\u001bC2妖术兵\u001bR歼灭败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 96,
+   "field": 3,
+   "text": "\u001bC1民众\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 97,
+   "field": 3,
+   "text": "\u001bC1民众\u001bR救出败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 98,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 99,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 100,
+   "field": 3,
+   "text": "成功妨碍\u001bC2虎战车\u001bR建造！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 101,
+   "field": 3,
+   "text": "妨碍\u001bC2虎战车\u001bR建造败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 102,
+   "field": 3,
+   "text": "\u001bC2猛兽\u001bR击破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 103,
+   "field": 3,
+   "text": "\u001bC2猛兽\u001bR击破败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 104,
+   "field": 3,
+   "text": "\u001bC2输送队长\u001bR击破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 105,
+   "field": 3,
+   "text": "\u001bC2输送队长\u001bR击破败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 106,
+   "field": 3,
+   "text": "与\u001bC1传令兵\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 107,
+   "field": 3,
+   "text": "与\u001bC1传令兵\u001bR会合败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 108,
+   "field": 3,
+   "text": "第%s战、开始！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 109,
+   "field": 3,
+   "text": "战斗胜利！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 110,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR军团陷入苦战！　请速去救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 111,
+   "field": 3,
+   "text": "发见\u001bC5贵重品\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 112,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、对\u001bC1%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 113,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、对\u001bC1%s\u001bR的\u001bC5%s\u001bR败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 114,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、对\u001bC2%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 115,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、对\u001bC2%s\u001bR的\u001bC5%s\u001bR败北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 116,
+   "field": 3,
+   "text": "\u001bC4兵粮库\u001bR压制！　\u001bC2敌军\u001bR弱化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 117,
+   "field": 3,
+   "text": "\u001bC4输送所\u001bR压制！　道具出现率提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 118,
+   "field": 3,
+   "text": "\u001bC4宝物库\u001bR压制！　宝物既时确保！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 119,
+   "field": 3,
+   "text": "\u001bC4传令所\u001bR压制！　\u001bC1友军\u001bR增援正在接近！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 120,
+   "field": 3,
+   "text": "\u001bC4马厩\u001bR压制！　\u001bC1自军\u001bR移动速度提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 121,
+   "field": 3,
+   "text": "\u001bC1友军\u001bR增援到达！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 122,
+   "field": 3,
+   "text": "\u001bC2敌军\u001bR增援到达！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 123,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、在战场发见的\u001bC5%s\u001bR有%s个！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 124,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、终了\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 125,
+   "field": 3,
+   "text": "\u001bC4军乐所\u001bR压制！　\u001bC1自军\u001bR士气开始提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 126,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR、开始\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 127,
+   "field": 3,
+   "text": "\u001bC2敌军\u001bR、因\u001bC4兵粮库\u001bR的效果强化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 128,
+   "field": 3,
+   "text": "所有玩家败走、败北！"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "全灭\u001bC2敌军\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵达\u001bC5目标地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR、\u001bC1%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "击破所有\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "捕获\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "击退\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "击破\u001bC2%s\u001bR军的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "防卫\u001bC1%s\u001bR、坚守\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "夺回\u001bC4南城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "夺回\u001bC4巨野城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "坚持\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵达\u001bC5目标地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内压制\u001bC4皖城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内击破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "夺回\u001bC4白马\u001bR与\u001bC4延津\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "抵达\u001bC5目标地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内到达指定配置"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "在\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR之前将击破"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "击破\u001bC2曹操\u001bR军的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC2蚩尤\u001bR分裂后、在\u001bC5１０\u001bR回合内将击破"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1民众\u001bR全灭"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走、\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR护卫败北\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "\u001bC4本阵\u001bR陷落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "所有\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1火计船守兵长\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走\u001bC4本阵\u001bR陷落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走\u001bC4樊城\u001bR陷落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走、\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走、\u001bC1民众\u001bR全灭"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走、\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR全灭"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR败走、\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走捕获3只以上动物"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1火计部队\u001bR中任意一人败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人败走、\u001bC4本阵\u001bR陷落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "\u001bC5幻之食材\u001bR未能全部搜集、\u001bC1%s\u001bR败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR\u001bC2%s\u001bR抵达\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "所有玩家败走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR败走超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR\u001bC1%s\u001bR败走、超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "确保\u001bC4增援到达地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "击破\u001bC4敌强袭部队\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "阻止\u001bC2敌精锐部队\u001bR的强袭"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "压制\u001bC4敌前线据点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "探索\u001bC2伏兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出马车"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "获得药物"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "发见\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "击退\u001bC2刺客\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "突破敌警戒网"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "识破伪情报"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "歼灭\u001bC2敌军增援\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "击破\u001bC2妖术兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "救出\u001bC1民众\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "救出\u001bC1女官\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "妨碍\u001bC2虎战车\u001bR建造"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "击破\u001bC2猛兽\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "击破\u001bC2输送队长\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "与\u001bC1传令兵\u001bR会合"
+  }
+ ]
+}
