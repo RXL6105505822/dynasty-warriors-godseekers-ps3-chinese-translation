@@ -147,7 +147,13 @@ DROP_SUB = {
     "岌": "危", "帷": "幕", "悄": "轻", "悉": "知", "悍": "猛", "惭": "愧",
     "憬": "向", "戳": "刺", "扔": "丢", "抡": "挥", "拢": "聚", "拱": "手",
     "拽": "拉", "捣": "闹", "掠": "抢", "措": "乱", "搬": "移", "撕": "裂",
-    "撼": "动",
+    "撼": "动", "摊": "事", "敲": "打", "梧": "木", "款": "待", "殃": "祸",
+    "殆": "尽", "浑": "满", "淌": "流", "淡": "浅", "淹": "水", "炫": "耀",
+    "熠": "闪", "獠": "牙", "玷": "污", "疗": "治", "痕": "伤",
+    "廓": "轮", "盼": "望", "睹": "见", "瞒": "骗", "瞠": "瞪", "讶": "惊",
+    "估": "算", "侈": "奢", "侦": "探", "偿": "还", "凋": "谢", "吝": "惜",
+    "哨": "花", "唬": "吓", "噬": "咬", "培": "育", "墟": "废", "审": "查",
+    "屡": "频", "岭": "山", "妇": "女", "瘦": "薄",
 }
 
 
@@ -325,6 +331,14 @@ def main():
                     continue
                 overrides.setdefault(e, {})[(tuple(path), row)] = data
 
+    # entry 22197: natural text grows the raw payload beyond its original stored size
+    # (iso_patch prototype cannot grow raw entries) -> keep the v4 text for this one entry
+    for _name, _d in v4maps.items():
+        if _d["entry"] == 22197:
+            for _o in _d["overrides"]:
+                overrides.setdefault(22197, {})[(tuple(_o["path"]), _o["row"])] = _o["text"]
+            break
+
     # system/online messages (entry1 path 0,0) keep v4 adapted text (large-font path)
     v4e1 = v4maps.get("patch_map_entry1_entry1.json")
     if v4e1:
@@ -445,9 +459,14 @@ def main():
     final_chars = {c for c in final_chars if printable(c)}
     selected_used = final_chars & selected
     usedC = (final_chars & C) | U | path5_protect
+    def carrier_ok(c):
+        o = ord(c)
+        return (0x4E00 <= o <= 0x9FFF) or (0x3040 <= o <= 0x30FF) or (0x3400 <= o <= 0x4DBF)
+
     free_slots = [{"glyph_index": i, "char": c, "rect": [float(x) for x in rects[i]]}
                   for i, c in enumerate(chars)
-                  if c and c not in usedC and float(rects[i][2]) >= 31 and float(rects[i][3]) >= 31]
+                  if c and c not in usedC and carrier_ok(c)
+                  and float(rects[i][2]) >= 31 and float(rects[i][3]) >= 31]
     print(f"final chars={len(final_chars)} selected_used={len(selected_used)} usedC={len(usedC)} free_slots={len(free_slots)}")
     if len(free_slots) < len(selected_used):
         print("WARNING: not enough carrier slots; need", len(selected_used), "have", len(free_slots))
