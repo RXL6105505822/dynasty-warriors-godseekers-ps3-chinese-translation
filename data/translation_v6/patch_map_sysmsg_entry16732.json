@@ -1,0 +1,1904 @@
+{
+ "entry": 16732,
+ "overrides": [
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 0,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢モ制\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 1,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR因\u001bA0%s\u001bR繋電落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 2,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢チ破%s人！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 3,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢チ破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 4,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢チ破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 5,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢チ破\u001bA0%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 6,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢識走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 7,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢洒済！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 8,
+   "field": 3,
+   "text": "挙陣耗尽齢識北！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 9,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢モ制\u001bC4遅入据点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 10,
+   "field": 3,
+   "text": "\u001bC2択グ\u001bR齢チ破！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 11,
+   "field": 3,
+   "text": "\u001bC1友グ\u001bR齢識走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 12,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢チ破\u001bC2択グ\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 13,
+   "field": 3,
+   "text": "\u001bC1友グ\u001bR齢因\u001bC2%s\u001bR繋識走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 14,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇補齢\u001bA0%s\u001bRグ①電入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 15,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的奇補齢\u001bC4%s\u001bR守倖隅電入混乱！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 16,
+   "field": 3,
+   "text": "因モ制\u001bC4宝物勧\u001bR齢薬得\u001bC5%s\u001bR%sぐ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 17,
+   "field": 3,
+   "text": "奴功目擲農成！　薬得武器及武ピ%s！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 18,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢単始防ポ\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 19,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢ね\u001bC4%s\u001bR撤出！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 20,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR守倖兵齢奴意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 21,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢奴意提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 22,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢冗\u001bA0%s\u001bR的奇補失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 23,
+   "field": 3,
+   "text": "因\u001bA0%s\u001bR的火覗齢\u001bC4%s\u001bRユ生火渕！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 24,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①齢奴意下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 25,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢士棄提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 26,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢士棄下降！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 27,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢因\u001bA0%s\u001bRグ①繋識走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 28,
+   "field": 3,
+   "text": "\u001bC4遅入据点\u001bR電落！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 29,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①電入苦奴！　説火速救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 30,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①電入苦奴！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 31,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢因支援技能\u001bC5並忍再起\u001bR重返奴紀！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 32,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢因\u001bA0%s\u001bR繋識走！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 33,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢吠化\u001bC4%s\u001bR的防ハ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 34,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢単始冗\u001bA0%s\u001bRグ①ユ起一黒攻チ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 35,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢単始冗\u001bA0%s\u001bRグ①遅行集中防御！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 36,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢作ごドバ隅ね\u001bA0%s\u001bRグ①出チ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 37,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 38,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢\u001bC5%s\u001bR失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 39,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢抵農\u001bC4%s\u001bR前！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 40,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵隅齢向\u001bC4%s\u001bR出チ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 41,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR工兵隅齢単始攻チ\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 42,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢チ退了鉄冗\u001bC4%s\u001bR的攻チ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 43,
+   "field": 3,
+   "text": "将工兵隅引処至\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 44,
+   "field": 3,
+   "text": "チ破択守倖隅齢療保ゴ躊建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 45,
+   "field": 3,
+   "text": "チ破択守倖隅齢療保投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 46,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢モ制ゴ躊建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 47,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢モ制投石机建造用地！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 48,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR齢1間弩減被チ栄！　ヌ余%s間！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 49,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR齢所有弩減均被チ栄！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 50,
+   "field": 3,
+   "text": "破『城侶上的弩減齢惚嶺ゴ躊！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 51,
+   "field": 3,
+   "text": "破『攻城兵器！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 52,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR齢耐久力降至50％以下！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 53,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR齢激昂！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 54,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR齢向\u001bC1%s\u001bR遅グ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 55,
+   "field": 3,
+   "text": "薬得\u001bC5名声%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 56,
+   "field": 3,
+   "text": "薬得\u001bC5巌酬金%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 57,
+   "field": 3,
+   "text": "薬得\u001bC5秘蛍武器\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 58,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢体力回倣！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 59,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢単始攻チ\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 60,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢単始防ポ\u001bC4%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 61,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢単始防ポ本隷！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 62,
+   "field": 3,
+   "text": "\u001bC4%s\u001bR的防ポ成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 63,
+   "field": 3,
+   "text": "\u001bC4%s本隷\u001bR的防ポ成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 64,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢単始向\u001bC4%s\u001bR遅グ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 67,
+   "field": 3,
+   "text": "\u001bA0%s\u001bR齢単始向\u001bC4%s\u001bR遅グ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 65,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢単始向\u001bC4%s本隷\u001bR遅グ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 66,
+   "field": 3,
+   "text": "\u001bC2%s\u001bR齢単始向\u001bC4%s本隷\u001bR遅グ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 68,
+   "field": 3,
+   "text": "成功療保\u001bC4係援到農地点\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 69,
+   "field": 3,
+   "text": "療保\u001bC4係援到農地点\u001bR失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 70,
+   "field": 3,
+   "text": "\u001bC4択吠補部隅\u001bRチ破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 71,
+   "field": 3,
+   "text": "\u001bC4択吠補部隅\u001bRチ破失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 72,
+   "field": 3,
+   "text": "成功阻止\u001bC2択精鎚部隅\u001bR的吠補！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 73,
+   "field": 3,
+   "text": "阻止\u001bC2択精鎚部隅\u001bR的吠補失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 74,
+   "field": 3,
+   "text": "\u001bC4択グ前紀据点\u001bRモ制成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 75,
+   "field": 3,
+   "text": "\u001bC4択グ前紀据点\u001bRモ制失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 76,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 77,
+   "field": 3,
+   "text": "与\u001bC1%s\u001bR会合失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 78,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR憐索成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 79,
+   "field": 3,
+   "text": "\u001bC2伏兵\u001bR憐索失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 80,
+   "field": 3,
+   "text": "駒躊救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 81,
+   "field": 3,
+   "text": "駒躊救出失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 82,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治塗成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 83,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR治塗失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 84,
+   "field": 3,
+   "text": "成功ユ煩\u001bC1%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 85,
+   "field": 3,
+   "text": "ユ煩\u001bC1%s\u001bR失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 86,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bRチ退成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 87,
+   "field": 3,
+   "text": "\u001bC2刺客\u001bRチ退失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 88,
+   "field": 3,
+   "text": "択警戒緒突破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 89,
+   "field": 3,
+   "text": "択警戒緒突破失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 90,
+   "field": 3,
+   "text": "ま情巌証破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 91,
+   "field": 3,
+   "text": "ま情巌証破失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 92,
+   "field": 3,
+   "text": "\u001bC2択グ係援\u001bR朶済成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 93,
+   "field": 3,
+   "text": "\u001bC2択グ係援\u001bR朶済失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 94,
+   "field": 3,
+   "text": "\u001bC2妖掻兵\u001bR朶済成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 95,
+   "field": 3,
+   "text": "\u001bC2妖掻兵\u001bR朶済失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 96,
+   "field": 3,
+   "text": "\u001bC1民ぷ\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 97,
+   "field": 3,
+   "text": "\u001bC1民ぷ\u001bR救出失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 98,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 99,
+   "field": 3,
+   "text": "\u001bC1女官\u001bR救出失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 100,
+   "field": 3,
+   "text": "成功妨碍\u001bC2虎奴躊\u001bR建造！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 101,
+   "field": 3,
+   "text": "妨碍\u001bC2虎奴躊\u001bR建造失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 102,
+   "field": 3,
+   "text": "\u001bC2猛ク\u001bRチ破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 103,
+   "field": 3,
+   "text": "\u001bC2猛ク\u001bRチ破失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 104,
+   "field": 3,
+   "text": "\u001bC2輔送隅閑\u001bRチ破成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 105,
+   "field": 3,
+   "text": "\u001bC2輔送隅閑\u001bRチ破失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 106,
+   "field": 3,
+   "text": "与\u001bC1ほ令兵\u001bR会合成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 107,
+   "field": 3,
+   "text": "与\u001bC1ほ令兵\u001bR会合失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 108,
+   "field": 3,
+   "text": "第%s奴齢単始！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 109,
+   "field": 3,
+   "text": "奴斗聴利！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 110,
+   "field": 3,
+   "text": "\u001bA0%s\u001bRグ①電入苦奴！　説速去救援！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 111,
+   "field": 3,
+   "text": "ユ煩\u001bC5豊重品\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 112,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢冗\u001bC1%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 113,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢冗\u001bC1%s\u001bR的\u001bC5%s\u001bR失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 114,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢冗\u001bC2%s\u001bR的\u001bC5%s\u001bR成功！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 115,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢冗\u001bC2%s\u001bR的\u001bC5%s\u001bR失識！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 116,
+   "field": 3,
+   "text": "\u001bC4兵穫勧\u001bRモ制！　\u001bC2択グ\u001bR弱化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 117,
+   "field": 3,
+   "text": "\u001bC4輔送所\u001bRモ制！　道具出煩率提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 118,
+   "field": 3,
+   "text": "\u001bC4宝物勧\u001bRモ制！　宝物効掃挙療保！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 119,
+   "field": 3,
+   "text": "\u001bC4ほ令所\u001bRモ制！　\u001bC1友グ\u001bR係援正在接近！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 120,
+   "field": 3,
+   "text": "\u001bC4駒厩\u001bRモ制！　\u001bC1自グ\u001bR移バ速度提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 121,
+   "field": 3,
+   "text": "\u001bC1友グ\u001bR係援到農！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 122,
+   "field": 3,
+   "text": "\u001bC2択グ\u001bR係援到農！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 123,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢在奴々ユ煩的\u001bC5%s\u001bRに有%sぐ！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 124,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢級束\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 125,
+   "field": 3,
+   "text": "\u001bC4グぜ所\u001bRモ制！　\u001bC1自グ\u001bR士棄単始提升！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 126,
+   "field": 3,
+   "text": "\u001bC1%s\u001bR齢単始\u001bC5%s\u001bR！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 127,
+   "field": 3,
+   "text": "\u001bC2択グ\u001bR齢因\u001bC4兵穫勧\u001bR的抜果繋吠化！"
+  },
+  {
+   "path": [
+    0,
+    0
+   ],
+   "row": 128,
+   "field": 3,
+   "text": "所有玩家識走齢識北！"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "全済\u001bC2択グ\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR抵農\u001bC5目擲地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bR齢奮\u001bC1%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "与\u001bC1%s\u001bR会合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "チ破所有\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bR、\u001bC2%s\u001bR、\u001bC2%s\u001bR及\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "捕薬\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "チ退\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "チ破\u001bC2%s\u001bRグ的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "防ポ\u001bC1%s\u001bR齢並守\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "偉回\u001bC4南城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "偉回\u001bC4鉅野城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "並持\u001bC5%s\u001bR回合"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵農\u001bC5目擲地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内モ制\u001bC4皖城\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内チ破\u001bC2%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "偉回\u001bC4白駒\u001bR与\u001bC4延津\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "抵農\u001bC5目擲地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内到農指定配置"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "在\u001bC5%s\u001bR回合内抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "在\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR之前将キチ破"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "チ破\u001bC2曹操\u001bRグ的所有武将"
+  },
+  {
+   "path": [
+    0,
+    1
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC2蚩尤\u001bR分裂后齢在\u001bC5１０\u001bR回合内将キチ破"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR奮\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 4,
+   "field": 0,
+   "text": "\u001bC1民ぷ\u001bR全済"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走齢奮\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR嶺ポ失識奮\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "\u001bC4本隷\u001bR電落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "所有\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR奮\u001bC1火覗船守倖兵閑\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走奮\u001bC4本隷\u001bR電落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走奮\u001bC4樊城\u001bR電落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走齢奮\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走齢奮\u001bC1民ぷ\u001bR全済"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走奮\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走齢奮\u001bC2%s\u001bR脱出成功"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走齢奮\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1%s\u001bR全済"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 20,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 21,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR及\u001bC1%s\u001bR識走齢奮\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 22,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走奮捕薬3只以上バ物"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 23,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR、\u001bC1火覗部隅\u001bR中任意一人識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 24,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR、\u001bC1%s\u001bR中任意一人識走齢奮\u001bC4本隷\u001bR電落"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 25,
+   "field": 0,
+   "text": "\u001bC5幻之食材\u001bR未能全部扱集齢奮\u001bC1%s\u001bR識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 26,
+   "field": 0,
+   "text": "\u001bC2%s\u001bR奮\u001bC2%s\u001bR抵農\u001bC5脱出地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 27,
+   "field": 0,
+   "text": "所有玩家識走"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 28,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR識走奮超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 29,
+   "field": 0,
+   "text": "超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    2
+   ],
+   "row": 30,
+   "field": 0,
+   "text": "\u001bC1%s\u001bR奮\u001bC1%s\u001bR識走齢奮超出限制回合"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 0,
+   "field": 0,
+   "text": "療保\u001bC4係援到農地点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 1,
+   "field": 0,
+   "text": "チ破\u001bC4択吠補部隅\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 2,
+   "field": 0,
+   "text": "阻止\u001bC2択精鎚部隅\u001bR的吠補"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 3,
+   "field": 0,
+   "text": "モ制\u001bC4択前紀据点\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 5,
+   "field": 0,
+   "text": "憐索\u001bC2伏兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 6,
+   "field": 0,
+   "text": "救出駒躊"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 7,
+   "field": 0,
+   "text": "薬得蔑物"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 8,
+   "field": 0,
+   "text": "ユ煩\u001bC1%s\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 9,
+   "field": 0,
+   "text": "チ退\u001bC2刺客\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 10,
+   "field": 0,
+   "text": "突破択警戒緒"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 11,
+   "field": 0,
+   "text": "証破ま情巌"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 12,
+   "field": 0,
+   "text": "朶済\u001bC2択グ係援\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 13,
+   "field": 0,
+   "text": "チ破\u001bC2妖掻兵\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 14,
+   "field": 0,
+   "text": "救出\u001bC1民ぷ\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 15,
+   "field": 0,
+   "text": "救出\u001bC1女官\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 16,
+   "field": 0,
+   "text": "妨碍\u001bC2虎奴躊\u001bR建造"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 17,
+   "field": 0,
+   "text": "チ破\u001bC2猛ク\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 18,
+   "field": 0,
+   "text": "チ破\u001bC2輔送隅閑\u001bR"
+  },
+  {
+   "path": [
+    0,
+    3
+   ],
+   "row": 19,
+   "field": 0,
+   "text": "与\u001bC1ほ令兵\u001bR会合"
+  }
+ ]
+}
