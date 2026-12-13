@@ -18,6 +18,7 @@ import font_build as fb
 import jp2simp
 import zh_finalize as ZF
 from v6_manual_map import MANUAL_SUB
+from v6_pref_sub import PREF_SUB
 
 TR = os.path.join(PROJ, "data", "translation")
 OUT_MAPS = os.path.join(PROJ, "data", "translation_v6")
@@ -138,6 +139,17 @@ DROP_SUB = {
     "孕": "育", "宰": "杀", "寇": "贼", "寒": "冷", "岁": "年", "岌": "危",
     "帷": "幕", "悄": "轻", "悉": "知", "悍": "猛", "惭": "愧",
 }
+DROP_SUB = {
+    "亦": "也", "伍": "队", "侣": "伴", "刷": "洗", "剔": "挑", "剪": "切",
+    "午": "中", "卸": "解", "吊": "悬", "吩": "命", "呸": "哼", "咐": "命",
+    "咽": "下", "喻": "比", "圣": "神", "垂": "落", "堵": "塞", "嫂": "姐",
+    "嫩": "柔", "孕": "育", "宰": "杀", "寇": "贼", "寒": "冷", "岁": "年",
+    "岌": "危", "帷": "幕", "悄": "轻", "悉": "知", "悍": "猛", "惭": "愧",
+    "憬": "向", "戳": "刺", "扔": "丢", "抡": "挥", "拢": "聚", "拱": "手",
+    "拽": "拉", "捣": "闹", "掠": "抢", "措": "乱", "搬": "移", "撕": "裂",
+    "撼": "动",
+}
+
 
 
 def printable(c):
@@ -224,6 +236,10 @@ def main():
     sub = {}
     allowed = C | selected
     for c in excluded:
+        v = PREF_SUB.get(c)
+        if v is not None and all((ch in C or ch in selected) for ch in v):
+            sub[c] = v
+            continue
         v = None
         for x in st.get(c, []):
             if x in C:
@@ -361,6 +377,26 @@ def main():
     U = {c for c in U2 if printable(c)}
     remain = [(e, p, r, t) for e, p, r, t in extra_rows if (p, r) not in overrides.get(e, {})]
     print("remaining untranslated rows:", len(remain), "protected chars:", len(U))
+
+    # entry1 path (0,5) contains DISPLAYED item/skill/UI names even when untranslated;
+    # protect their original characters so carriers do not overwrite their glyphs.
+    import re as _re
+    _ph = _re.compile(r"予備|説明|攻撃タイプ|DLC|シナリオ|ゲームヘルプ|ステージ|タイプ|を表示|が入ります|テスト|パターン|モーション|ウェポン|予告|ダミー|素材|エフェクト|エモート|カット|ナレーション|ボイス|サウンド|ムービー|タイトル|テキスト|データ")
+    path5_protect = set()
+    path5_disp = 0
+    for line in open(os.path.join(PROJ, "data", "text", "all_rows.jsonl"), encoding="utf-8"):
+        r = json.loads(line)
+        if r["entry"] != 1 or tuple(r["path"]) != (0, 5):
+            continue
+        if (1, (0, 5), r["row"]) in ov4:
+            continue
+        txt = r.get("clean") or r.get("text") or ""
+        if _ph.search(txt):
+            continue
+        path5_disp += 1
+        path5_protect.update(txt)
+    path5_protect = {c for c in path5_protect if printable(c)}
+    print("path5 displayed-ish rows:", path5_disp, "protected chars:", len(path5_protect))
     for e, p, r, t in remain:
         print("  REMAIN", e, p, r, repr(t)[:80])
 
@@ -408,9 +444,10 @@ def main():
             final_chars.update(txt)
     final_chars = {c for c in final_chars if printable(c)}
     selected_used = final_chars & selected
-    usedC = (final_chars & C) | U
+    usedC = (final_chars & C) | U | path5_protect
     free_slots = [{"glyph_index": i, "char": c, "rect": [float(x) for x in rects[i]]}
-                  for i, c in enumerate(chars) if c and c not in usedC]
+                  for i, c in enumerate(chars)
+                  if c and c not in usedC and float(rects[i][2]) >= 31 and float(rects[i][3]) >= 31]
     print(f"final chars={len(final_chars)} selected_used={len(selected_used)} usedC={len(usedC)} free_slots={len(free_slots)}")
     if len(free_slots) < len(selected_used):
         print("WARNING: not enough carrier slots; need", len(selected_used), "have", len(free_slots))
