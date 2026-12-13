@@ -123,3 +123,21 @@ py -3 tools/iso_patch.py --undo --iso data/patch2/game.zh-v4.iso `
 3. 图片/影片/奖杯/ EBOOT 文字汉化（用户此前明确不做）。
 4. cp932 旧表（已确认不需要）。
 5. 全量润色/术语统一（可在现有 patch_map 上做二次校对）。
+
+---
+
+## 12. v6 完结后的补充（2026-12-13）
+
+- 最终版 **v6.2**：data/patch2/game.zh-v6.iso
+  SHA-256 13d98ffd422509ec4bbf83278bdb9cb19f53e313c7ef2f1d1dfd281b474f5f1b
+  —— 自然译文 + 字库扩展（载体槽位），可读性优于 v4，但改动 LINKDATA #7 图集，风险高于 v4。
+- 稳定回退 **v4**：data/patch2/game.zh-v4.iso
+  SHA-256 F00CF9F012288113821765BE21EF2E8B7356604C4BC0C4D03584C4639DAE2E85
+  —— 只改文本、不改字库。
+- **v6 不需要任何 RPCS3 patch**；如曾启用 v5 试验补丁，请清空 patches/ 并删除
+  config/patch_config.yml。
+- 最终交付/交接说明见 [docs/32-project-completion-final.md](32-project-completion-final.md)；
+  v6 全部 412 条字级替换见 [docs/31-v6-substitutions.md](31-v6-substitutions.md)。
+- 自然译文底稿 data/translation/out/*.zh.jsonl（15,624 条）是最有价值的资产，请勿删除；
+  改 v6 文本/字库前先备份 data/translation_v6/ 与 data/font/research/atlas_v6.bin。
+
