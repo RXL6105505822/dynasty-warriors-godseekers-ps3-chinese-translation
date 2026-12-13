@@ -16,3 +16,7 @@ __pycache__/
 
 # 调研用的游戏素材派生图片（仅本地，不提交）
 data/font/research/
+
+# PSV 官方繁中版原始文件与解包产物（大文件，不入库）
+PCSH10006/
+data/psv/
