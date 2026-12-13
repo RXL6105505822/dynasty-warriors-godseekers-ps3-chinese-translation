@@ -3,7 +3,7 @@
 > 目标：搞清 KTGL / Soft Engine 的文本容器（LINKDATA → DataTable → "LX" 表 / 内层 chunked-zlib），
 > 特别是剧情文本的注音控制码（ESC `F0/F1/F2`）、消息表头结构；
 > 给出可复现解析器 `tools/parse_text_container.py`；
-> 并记录现成可复用工具、官方中文版/民间汉化情况。
+> 并记录现成可复用工具与民间汉化情况。
 >
 > 证据来源：对 `D:\PS3_GAME\USRDIR\LINKDATA.BIN`（7.12 GB）解压出的 12,462 个非空条目的全量扫描
 > （`data/extracted/`），以及 Cethleann、GokonSoftworks、TitanUnpacker 等公开研究/工具源码。
@@ -31,9 +31,8 @@
    解析器做了自动回退。全文没有 UTF-16/BOM。
 6. 全量文本规模（解析器 `--all --stats` 实测）：**630 个含日文条目 / 1,023 张文本表 / 45,866 条非空日文行 /
    去重后 26,501 行 / 577,429 字符**。分类明细见 §8。
-7. 官方有 **PS4/PS3/PSV 繁体中文版**（2016 冬），英文版为 PS4/PSV 的 *Dynasty Warriors: Godseekers*；
-   **未发现 PS3 日版的民间汉化/文本 DUMP**。官方中文 PS3 版与日版同引擎同 LINKDATA 结构，
-   是最有价值的译文/术语来源（详见 §12）。
+7. 本作英文版为 PS4/PSV 的 *Dynasty Warriors: Godseekers*（2017 年欧美发行），可作术语参考；
+   **未发现 PS3 日版的民间汉化/文本 DUMP**（详见 §12）。
 8. 现成可复用实现：**Cethleann**（KTGL/Soft Engine 研究库，已停止维护）里有 XL19 解析、XL 头结构、列类型枚举、
    chunked-zlib/StreamCompression 实现；**GokonSoftworks** 是 Omega Force 游戏 mod 工具，其"追加 payload + 改 IDX"的
    mod 方案可直接借鉴到本作 PS3 的重新打包（详见 §11）。
@@ -478,23 +477,14 @@ scene  msg     t0=410   t1=800  char=0   offset=0x118 → 0x18+0x118=0x130 处�
 
 ---
 
-## 12. 官方中文版与民间汉化调研
+## 12. 民间汉化调研（补记）
 
-- **官方繁体中文版存在，且 PS3 也有**：KOEI TECMO 台湾官网《真·三國無雙 英傑傳》页面标注对应机种
-  **PlayStation®4 / PlayStation®3 / PlayStation®Vita**，且"中文版 好評發售中"；中文版 2016 年冬发售。
-  https://www.gamecity.com.tw/smusou_eiketsuden/
-  亚洲版中文 PSV 商品名"真三国无双 英杰传（中文字幕）"，编号 PCSH10006（港版中文，NONPDRM）。
-  https://www.play-asia.com/zh-cn/shin-sangoku-musou-eiketsuden-chinese-subs/13/70a0op
-- **英文版**：《Dynasty Warriors: Godseekers》（PS4/PSV，2017 年欧美发行）——可作英文译名/术语参考
-  （三国人物英文名、技能名等）。
 - **PS3 日版的民间汉化**：检索 GitHub / reshax / zenhax / GBAtemp / 贴吧 / a9vg 均**未发现**本作 PS3 日版的
   汉化补丁或公开文本 DUMP；GBAtemp 的 PS3 fan translation 讨论帖提到本作但无实际项目。
   https://gbatemp.net/threads/ps3-fan-english-translation.444583/
 - **可借鉴路径**：
-  1. 官方中文 PS3 版的 LINKDATA 与日版同构（同引擎同版本），**理论上可直接解包中文版取译文**，
-     按本调研的偏移表映射回日版文本槽位，能极大提高翻译质量/一致性（前提是拿到中文版 PKG/ISO 并解密）。
-  2. 英文版（Godseekers）文本若格式相同，可作术语表/机翻校验语料。
-  3. 若只能人工翻译，建议以 §8 的 `--tsv` 导出为 CAT 工作底稿（已带 ruby/控制码标注与 clean 列）。
+  1. 英文版（Godseekers）文本若格式相同，可作术语表/机翻校验语料。
+  2. 若只能人工翻译，建议以 §8 的 `--tsv` 导出为 CAT 工作底稿（已带 ruby/控制码标注与 clean 列）。
 
 ---
 
@@ -508,7 +498,6 @@ scene  msg     t0=410   t1=800  char=0   offset=0x118 → 0x18+0x118=0x130 处�
 5. `#4` 的 50 个槽位中 47 个为空：是预留容量还是未使用内容（结局/后日谈只用了 3 个）。
 6. >64 KiB 块的 `block_size` 截断：引擎读取时是否完全不看该字段（推测以父容器为准），未在运行时验证。
 7. PS3 是否需要重签 EBOOT/更新 PKG 校验才能加载修改后的 LINKDATA（取决于部署方式：ISO 直改 vs PKG vs HEN 加载）。
-8. 官方中文版文本与日版的槽位对应关系（拿中文版后可做 diff 验证）。
 
 ---
 
@@ -575,6 +564,4 @@ py -3 tools/parse_text_container.py --all --stats
 - GokonSoftworks：https://github.com/PythWare/GokonSoftworks
 - TitanUnpacker：https://github.com/TraduSquare/TitanUnpacker
 - reshax FOTNS Linkdata：https://reshax.com/topic/19198-fotns-kens-rage-xbox360-linkdata-archives/
-- 官方中文版（KOEI TECMO 台湾）：https://www.gamecity.com.tw/smusou_eiketsuden/
-- 中文 PSV 商品页：https://www.play-asia.com/zh-cn/shin-sangoku-musou-eiketsuden-chinese-subs/13/70a0op
 - GBAtemp PS3 fan translation 讨论：https://gbatemp.net/threads/ps3-fan-english-translation.444583/
