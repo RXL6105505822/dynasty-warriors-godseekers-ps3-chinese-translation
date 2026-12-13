@@ -93,7 +93,39 @@ def to_dxt5_blocks(rgba, w, h):
     return bytes(out)
 
 
-def write_alpha_region(blob, w, h, u, v, rw, rh, alpha_img):
+def paint_glyphs(blob, w, h, items):
+    """Paint many glyph rects at exact pixel positions, then re-encode only the affected
+    DXT5 alpha blocks (RGB blocks untouched). items: [(u, v, L-mode image)].
+
+    This is pixel-aligned with the DXT5 4x4 block grid; pixels outside each glyph rect keep
+    their current atlas content, so neighbouring glyphs are not damaged.
+    """
+    im = decode_atlas(blob, w, h)
+    alpha = im.getchannel("A").copy()
+    bw = w // 4
+    touched = set()
+    for u, v, img in items:
+        alpha.paste(img, (u, v))
+        x0 = (u // 4) * 4
+        y0 = (v // 4) * 4
+        x1 = ((u + img.width + 3) // 4) * 4
+        y1 = ((v + img.height + 3) // 4) * 4
+        for by in range(y0, y1, 4):
+            for bx in range(x0, x1, 4):
+                touched.add((by // 4) * bw + (bx // 4))
+    b = bytearray(blob)
+    for bi in touched:
+        bx = (bi % bw) * 4
+        by = (bi // bw) * 4
+        vals = []
+        for y in range(4):
+            for x in range(4):
+                vals.append(alpha.getpixel((bx + x, by + y)))
+        b[bi * 16:bi * 16 + 8] = encode_alpha_block(vals)
+    return bytes(b)
+
+
+def write_alpha_region(blob, w, h, u, v, rw, rh, alpha_img, white_rgb=False):
     """Update DXT5 alpha blocks of region [u,u+rw)x[v,v+rh) in the raw DXT5 blob."""
     b = bytearray(blob)
     for by in range(v, v + rh, 4):
@@ -107,6 +139,8 @@ def write_alpha_region(blob, w, h, u, v, rw, rh, alpha_img):
             block_index = (by // 4) * (w // 4) + (bx // 4)
             off = block_index * 16
             b[off:off + 8] = encode_alpha_block(vals)
+            if white_rgb:
+                b[off + 8:off + 16] = b"\xff\xff\xff\xff\x00\x00\x00\x00"
     return bytes(b)
 
 

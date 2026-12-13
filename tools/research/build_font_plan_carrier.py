@@ -26,7 +26,7 @@ OUT_MAPS = os.path.join(PROJ, "data", "translation_v5c")
 FONT_TABLE = os.path.join(PROJ, "data", "font", "research", "ps3_font_table.json")
 OUTDIR = os.path.join(PROJ, "data", "font", "research")
 FONT_PATH = r"C:\Windows\Fonts\NotoSansSC-VF.ttf"
-FONT_SIZE = 29
+FONT_SIZE = 30
 
 
 def printable(c):
@@ -156,18 +156,22 @@ def main():
                   ensure_ascii=False, indent=1)
     print("wrote encoded maps to", OUT_MAPS)
 
-    # 3) paint carrier slots
+    # 3) paint carrier slots + repaint existing CJK, pixel-aligned to the DXT5 block grid
     d, data_off, w, h = fb.load_atlas_bytes()
     blob = d[data_off:data_off + w * h]
     font = ImageFont.truetype(FONT_PATH, FONT_SIZE)
+    try:
+        font.set_variation_by_name("Medium")
+    except Exception:
+        pass
+    items = []
     for ch in new:
         s = assign[ch]
         u, v, rw, rh = [int(round(x)) for x in s["rect"]]
-        img = render_glyph(ch, font)
-        img = img.resize((rw, rh), Image.LANCZOS)
-        blob = fb.write_alpha_region(blob, w, h, u, v, rw, rh, img, white_rgb=True)
+        img = render_glyph(ch, font).resize((rw, rh), Image.LANCZOS)
+        items.append((u, v, img))
 
-    # 3b) repaint CJK characters that already exist in the font, so all translated CJK
+    # repaint CJK characters that already exist in the font, so all translated CJK
     # uses the same font family (Noto Sans SC) instead of mixing original glyphs + Noto
     def is_cjk(c):
         o = ord(c)
@@ -179,11 +183,11 @@ def main():
         if s is None or not is_cjk(ch):
             continue
         u, v, rw, rh = [int(round(x)) for x in s["rect"]]
-        img = render_glyph(ch, font)
-        img = img.resize((rw, rh), Image.LANCZOS)
-        blob = fb.write_alpha_region(blob, w, h, u, v, rw, rh, img, white_rgb=True)
+        img = render_glyph(ch, font).resize((rw, rh), Image.LANCZOS)
+        items.append((u, v, img))
         repainted += 1
-    print("repainted existing CJK glyphs:", repainted)
+    blob = fb.paint_glyphs(blob, w, h, items)
+    print("repainted existing CJK glyphs:", repainted, "total painted:", len(items))
     im2 = fb.decode_atlas(blob, w, h)
     # verification montage
     cols, cell = 20, 48
